@@ -1,0 +1,134 @@
+{
+    "os": "Linux-5.15.0-105-generic-x86_64-with-glibc2.35",
+    "python": "3.11.8",
+    "heartbeatAt": "2025-05-21T10:00:42.149867",
+    "startedAt": "2025-05-21T10:00:42.047246",
+    "docker": null,
+    "cuda": null,
+    "args": [
+        "--T_0=10",
+        "--T_mult=2",
+        "--batch_size=16",
+        "--early_stop_delta=0.008022404979287474",
+        "--early_stop_patience=10",
+        "--epochs=200",
+        "--grad_clip=0.5110503958845557",
+        "--optimizer=sgd",
+        "--scheduler_type=cosine",
+        "--step_gamma=0.6378784441780049",
+        "--step_size=3"
+    ],
+    "state": "running",
+    "program": "/home/featurize/work/UI_PRMD/ex2/train_sweep.py",
+    "codePathLocal": "train_sweep.py",
+    "codePath": "train_sweep.py",
+    "host": "featurize",
+    "username": "featurize",
+    "executable": "/environment/miniconda3/bin/python",
+    "cpu_count": 16,
+    "cpu_count_logical": 16,
+    "cpu_freq": {
+        "current": 2894.561999999999,
+        "min": 0.0,
+        "max": 0.0
+    },
+    "cpu_freq_per_core": [
+        {
+            "current": 2894.562,
+            "min": 0.0,
+            "max": 0.0
+        },
+        {
+            "current": 2894.562,
+            "min": 0.0,
+            "max": 0.0
+        },
+        {
+            "current": 2894.562,
+            "min": 0.0,
+            "max": 0.0
+        },
+        {
+            "current": 2894.562,
+            "min": 0.0,
+            "max": 0.0
+        },
+        {
+            "current": 2894.562,
+            "min": 0.0,
+            "max": 0.0
+        },
+        {
+            "current": 2894.562,
+            "min": 0.0,
+            "max": 0.0
+        },
+        {
+            "current": 2894.562,
+            "min": 0.0,
+            "max": 0.0
+        },
+        {
+            "current": 2894.562,
+            "min": 0.0,
+            "max": 0.0
+        },
+        {
+            "current": 2894.562,
+            "min": 0.0,
+            "max": 0.0
+        },
+        {
+            "current": 2894.562,
+            "min": 0.0,
+            "max": 0.0
+        },
+        {
+            "current": 2894.562,
+            "min": 0.0,
+            "max": 0.0
+        },
+        {
+            "current": 2894.562,
+            "min": 0.0,
+            "max": 0.0
+        },
+        {
+            "current": 2894.562,
+            "min": 0.0,
+            "max": 0.0
+        },
+        {
+            "current": 2894.562,
+            "min": 0.0,
+            "max": 0.0
+        },
+        {
+            "current": 2894.562,
+            "min": 0.0,
+            "max": 0.0
+        },
+        {
+            "current": 2894.562,
+            "min": 0.0,
+            "max": 0.0
+        }
+    ],
+    "disk": {
+        "/": {
+            "total": 1162.8231506347656,
+            "used": 22.673572540283203
+        }
+    },
+    "gpu": "NVIDIA GeForce RTX 3090",
+    "gpu_count": 1,
+    "gpu_devices": [
+        {
+            "name": "NVIDIA GeForce RTX 3090",
+            "memory_total": 25769803776
+        }
+    ],
+    "memory": {
+        "total": 54.91648483276367
+    }
+}

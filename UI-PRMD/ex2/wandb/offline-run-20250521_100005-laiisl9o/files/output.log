@@ -1,0 +1,46 @@
+Current configuration:
+  T_0: 13
+  T_mult: 1
+  batch_size: 8
+  early_stop_delta: 0.006402078780374598
+  early_stop_patience: 11
+  epochs: 100
+  grad_clip: 0.7897633703495008
+  optimizer: adam
+  scheduler_type: step
+  step_gamma: 0.8939634445383983
+  step_size: 3
+Random seed: 7848
+Using StepLR with step_size=3, gamma=0.8939634445383983
+Using EarlyStopper with patience=11, min_delta=0.006402078780374598
+Training for 100 epochs
+Epoch [1/100], Train Loss: 1.5865, Validation Loss: 1.7663, Val MAD: 1.2414
+Epoch [2/100], Train Loss: 0.6600, Validation Loss: 1.3992, Val MAD: 1.1550
+Epoch [3/100], Train Loss: 0.3190, Validation Loss: 2.9986, Val MAD: 1.6804
+Epoch [4/100], Train Loss: 0.2901, Validation Loss: 0.2795, Val MAD: 0.4844
+Epoch [5/100], Train Loss: 0.1226, Validation Loss: 0.1546, Val MAD: 0.3356
+Epoch [6/100], Train Loss: 0.1394, Validation Loss: 0.2757, Val MAD: 0.5187
+Epoch [7/100], Train Loss: 0.1653, Validation Loss: 0.0423, Val MAD: 0.1637
+Epoch [8/100], Train Loss: 0.0866, Validation Loss: 0.1524, Val MAD: 0.3963
+Epoch [9/100], Train Loss: 0.1157, Validation Loss: 0.0294, Val MAD: 0.1576
+Epoch [10/100], Train Loss: 0.0466, Validation Loss: 0.0950, Val MAD: 0.3070
+Epoch [11/100], Train Loss: 0.0878, Validation Loss: 0.0116, Val MAD: 0.1006
+Epoch [12/100], Train Loss: 0.0255, Validation Loss: 0.0271, Val MAD: 0.1374
+Epoch [13/100], Train Loss: 0.0330, Validation Loss: 0.0175, Val MAD: 0.1270
+Epoch [14/100], Train Loss: 0.0451, Validation Loss: 0.0856, Val MAD: 0.3029
+Epoch [15/100], Train Loss: 0.0610, Validation Loss: 0.0094, Val MAD: 0.0721
+Epoch [16/100], Train Loss: 0.0390, Validation Loss: 0.0188, Val MAD: 0.0800
+Epoch [17/100], Train Loss: 0.0324, Validation Loss: 0.0450, Val MAD: 0.1751
+Epoch [18/100], Train Loss: 0.0385, Validation Loss: 0.0079, Val MAD: 0.0815
+Epoch [19/100], Train Loss: 0.0589, Validation Loss: 0.0525, Val MAD: 0.2341
+Epoch [20/100], Train Loss: 0.0330, Validation Loss: 0.0292, Val MAD: 0.1668
+Epoch [21/100], Train Loss: 0.0304, Validation Loss: 0.0416, Val MAD: 0.2004
+Epoch [22/100], Train Loss: 0.0399, Validation Loss: 0.0077, Val MAD: 0.0687
+Epoch [23/100], Train Loss: 0.0296, Validation Loss: 0.0253, Val MAD: 0.1548
+Epoch [24/100], Train Loss: 0.0387, Validation Loss: 0.0162, Val MAD: 0.1031
+Epoch [25/100], Train Loss: 0.0224, Validation Loss: 0.0102, Val MAD: 0.0967
+🚨 Early stopping at epoch 26 | Best MAD: 0.0721
+Test Loss: 0.0086
+MAD: 0.0720
+RMSE: 0.0865
+MAPE: 10.6228

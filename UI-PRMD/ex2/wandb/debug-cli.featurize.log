@@ -1,0 +1,1198 @@
+2025-05-21 08:32:29 INFO Running runs: []
+2025-05-21 08:32:30 INFO Agent received command: run
+2025-05-21 08:32:30 INFO Agent starting run with config:
+	T_0: 11
+	batch_size: 16
+	early_stop_delta: 0.005447203709539495
+	early_stop_patience: 14
+	epochs: 200
+	optimizer: sgd
+	scheduler_type: cosine
+	step_gamma: 0.592147073581621
+	step_size: 4
+2025-05-21 08:32:30 INFO About to run command: /usr/bin/env python train_sweep.py --T_0=11 --batch_size=16 --early_stop_delta=0.005447203709539495 --early_stop_patience=14 --epochs=200 --optimizer=sgd --scheduler_type=cosine --step_gamma=0.592147073581621 --step_size=4
+2025-05-21 08:32:35 INFO Running runs: ['d99fpqu6']
+2025-05-21 08:34:32 INFO Running runs: []
+2025-05-21 08:34:33 INFO Agent received command: run
+2025-05-21 08:34:33 INFO Agent starting run with config:
+	T_0: 14
+	T_mult: 2
+	batch_size: 16
+	early_stop_delta: 0.009572217992553929
+	early_stop_patience: 13
+	epochs: 100
+	grad_clip: 0.6418342065239294
+	optimizer: adam
+	scheduler_type: step
+	step_gamma: 0.6815494390719992
+	step_size: 3
+2025-05-21 08:34:33 INFO About to run command: /usr/bin/env python train_sweep.py --T_0=14 --T_mult=2 --batch_size=16 --early_stop_delta=0.009572217992553929 --early_stop_patience=13 --epochs=100 --grad_clip=0.6418342065239294 --optimizer=adam --scheduler_type=step --step_gamma=0.6815494390719992 --step_size=3
+2025-05-21 08:34:38 INFO Running runs: ['w5jj5fzy']
+2025-05-21 08:50:19 INFO Running runs: []
+2025-05-21 08:50:20 INFO Agent received command: run
+2025-05-21 08:50:20 INFO Agent starting run with config:
+	T_0: 15
+	T_mult: 2
+	batch_size: 16
+	early_stop_delta: 0.0099629008658052
+	early_stop_patience: 11
+	epochs: 100
+	grad_clip: 0.9968422208688252
+	optimizer: sgd
+	scheduler_type: step
+	step_gamma: 0.5925369723067678
+	step_size: 5
+2025-05-21 08:50:20 INFO About to run command: /usr/bin/env python train_sweep.py --T_0=15 --T_mult=2 --batch_size=16 --early_stop_delta=0.0099629008658052 --early_stop_patience=11 --epochs=100 --grad_clip=0.9968422208688252 --optimizer=sgd --scheduler_type=step --step_gamma=0.5925369723067678 --step_size=5
+2025-05-21 08:50:25 INFO Running runs: ['v9rthg5q']
+2025-05-21 09:58:56 INFO Cleaning up finished run: v9rthg5q
+2025-05-21 09:58:56 INFO Agent received command: run
+2025-05-21 09:58:56 INFO Agent starting run with config:
+	T_0: 10
+	T_mult: 2
+	batch_size: 16
+	early_stop_delta: 0.008022404979287474
+	early_stop_patience: 10
+	epochs: 200
+	grad_clip: 0.5110503958845557
+	optimizer: sgd
+	scheduler_type: cosine
+	step_gamma: 0.6378784441780049
+	step_size: 3
+2025-05-21 09:58:56 INFO About to run command: /usr/bin/env python train_sweep.py --T_0=10 --T_mult=2 --batch_size=16 --early_stop_delta=0.008022404979287474 --early_stop_patience=10 --epochs=200 --grad_clip=0.5110503958845557 --optimizer=sgd --scheduler_type=cosine --step_gamma=0.6378784441780049 --step_size=3
+2025-05-21 09:59:01 INFO Running runs: ['nyx3a9hj']
+2025-05-21 10:07:12 INFO open for scan: /home/featurize/work/UI_PRMD/ex2/wandb/offline-run-20250521_081809-2uv8z3hp/run-2uv8z3hp.wandb
+2025-05-21 10:07:13 ERROR 404 response executing GraphQL.
+2025-05-21 10:07:13 ERROR {"errors":[{"message":"sweep 1zg4prry not found","path":["upsertBucket"]}],"data":{"upsertBucket":null}}
+2025-05-21 10:07:13 ERROR It appears that you do not have permission to access the requested resource. Please reach out to the project owner to grant you access. If you have the correct permissions, verify that there are no issues with your networking setup.(Error 404: Not Found)
+Traceback (most recent call last):
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/sdk/lib/retry.py", line 131, in __call__
+    result = self._call_fn(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/sdk/internal/internal_api.py", line 369, in execute
+    return self.client.execute(*args, **kwargs)  # type: ignore
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/vendor/gql-0.2.0/wandb_gql/client.py", line 52, in execute
+    result = self._get_result(document, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/vendor/gql-0.2.0/wandb_gql/client.py", line 60, in _get_result
+    return self.transport.execute(document, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/sdk/lib/gql_request.py", line 59, in execute
+    request.raise_for_status()
+  File "/environment/miniconda3/lib/python3.11/site-packages/requests/models.py", line 1021, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 404 Client Error: Not Found for url: https://api.wandb.ai/graphql
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/sdk/internal/sender.py", line 969, in send_run
+    server_run = self._init_run(run, config_value_dict)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/sdk/internal/sender.py", line 1014, in _init_run
+    server_run, inserted, server_messages = self._api.upsert_run(
+                                            ^^^^^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/apis/normalize.py", line 73, in wrapper
+    raise err
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/apis/normalize.py", line 41, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/sdk/internal/internal_api.py", line 2217, in upsert_run
+    response = self.gql(
+               ^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/sdk/internal/internal_api.py", line 341, in gql
+    ret = self._retry_gql(
+          ^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/sdk/lib/retry.py", line 147, in __call__
+    retry_timedelta_triggered = check_retry_fn(e)
+                                ^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/util.py", line 968, in check_retry_fn
+    return fallback_retry_fn(e)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/util.py", line 910, in no_retry_auth
+    raise CommError(
+wandb.errors.CommError: It appears that you do not have permission to access the requested resource. Please reach out to the project owner to grant you access. If you have the correct permissions, verify that there are no issues with your networking setup.(Error 404: Not Found)
+2025-05-21 10:07:13 INFO saving file wandb-metadata.json with policy now
+2025-05-21 10:07:13 INFO saving file wandb-summary.json with policy end
+2025-05-21 10:07:13 INFO handling exit code: 1
+2025-05-21 10:07:13 INFO handling runtime: 8
+2025-05-21 10:07:13 INFO saving file wandb-summary.json with policy end
+2025-05-21 10:07:13 INFO send defer
+2025-05-21 10:07:13 INFO handle sender defer: 0
+2025-05-21 10:07:13 INFO send defer: 1
+2025-05-21 10:07:13 INFO handle sender defer: 1
+2025-05-21 10:07:13 INFO send defer: 2
+2025-05-21 10:07:13 INFO handle sender defer: 2
+2025-05-21 10:07:13 INFO send defer: 3
+2025-05-21 10:07:13 INFO handle sender defer: 3
+2025-05-21 10:07:13 INFO send defer: 4
+2025-05-21 10:07:13 INFO handle sender defer: 4
+2025-05-21 10:07:13 INFO send defer: 5
+2025-05-21 10:07:13 INFO handle sender defer: 5
+2025-05-21 10:07:13 INFO send defer: 6
+2025-05-21 10:07:13 INFO handle sender defer: 6
+2025-05-21 10:07:13 INFO send defer: 7
+2025-05-21 10:07:13 INFO handle sender defer: 7
+2025-05-21 10:07:13 INFO send defer: 8
+2025-05-21 10:07:13 INFO handle sender defer: 8
+2025-05-21 10:07:13 INFO Attempting to build job artifact
+2025-05-21 10:07:13 WARNING No requirements.txt found, not creating job artifact. See https://docs.wandb.ai/guides/launch/create-job
+2025-05-21 10:07:13 INFO send defer: 9
+2025-05-21 10:07:13 INFO handle sender defer: 9
+2025-05-21 10:07:13 INFO send defer: 10
+2025-05-21 10:07:13 INFO handle sender defer: 10
+2025-05-21 10:07:13 INFO send defer: 11
+2025-05-21 10:07:13 INFO handle sender defer: 11
+2025-05-21 10:07:13 INFO send defer: 12
+2025-05-21 10:07:13 INFO handle sender defer: 12
+2025-05-21 10:07:13 INFO send defer: 13
+2025-05-21 10:07:13 INFO handle sender defer: 13
+2025-05-21 10:07:13 INFO send defer: 14
+2025-05-21 10:07:13 INFO handle sender defer: 14
+2025-05-21 10:07:13 INFO shutting down sender
+2025-05-21 10:07:13 INFO open for scan: /home/featurize/work/UI_PRMD/ex2/wandb/offline-run-20250521_081821-wn429z7y/run-wn429z7y.wandb
+2025-05-21 10:07:14 ERROR 404 response executing GraphQL.
+2025-05-21 10:07:14 ERROR {"errors":[{"message":"sweep 1zg4prry not found","path":["upsertBucket"]}],"data":{"upsertBucket":null}}
+2025-05-21 10:07:14 ERROR It appears that you do not have permission to access the requested resource. Please reach out to the project owner to grant you access. If you have the correct permissions, verify that there are no issues with your networking setup.(Error 404: Not Found)
+Traceback (most recent call last):
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/sdk/lib/retry.py", line 131, in __call__
+    result = self._call_fn(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/sdk/internal/internal_api.py", line 369, in execute
+    return self.client.execute(*args, **kwargs)  # type: ignore
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/vendor/gql-0.2.0/wandb_gql/client.py", line 52, in execute
+    result = self._get_result(document, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/vendor/gql-0.2.0/wandb_gql/client.py", line 60, in _get_result
+    return self.transport.execute(document, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/sdk/lib/gql_request.py", line 59, in execute
+    request.raise_for_status()
+  File "/environment/miniconda3/lib/python3.11/site-packages/requests/models.py", line 1021, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 404 Client Error: Not Found for url: https://api.wandb.ai/graphql
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/sdk/internal/sender.py", line 969, in send_run
+    server_run = self._init_run(run, config_value_dict)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/sdk/internal/sender.py", line 1014, in _init_run
+    server_run, inserted, server_messages = self._api.upsert_run(
+                                            ^^^^^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/apis/normalize.py", line 73, in wrapper
+    raise err
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/apis/normalize.py", line 41, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/sdk/internal/internal_api.py", line 2217, in upsert_run
+    response = self.gql(
+               ^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/sdk/internal/internal_api.py", line 341, in gql
+    ret = self._retry_gql(
+          ^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/sdk/lib/retry.py", line 147, in __call__
+    retry_timedelta_triggered = check_retry_fn(e)
+                                ^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/util.py", line 968, in check_retry_fn
+    return fallback_retry_fn(e)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/util.py", line 910, in no_retry_auth
+    raise CommError(
+wandb.errors.CommError: It appears that you do not have permission to access the requested resource. Please reach out to the project owner to grant you access. If you have the correct permissions, verify that there are no issues with your networking setup.(Error 404: Not Found)
+2025-05-21 10:07:14 INFO saving file wandb-metadata.json with policy now
+2025-05-21 10:07:14 INFO saving file wandb-summary.json with policy end
+2025-05-21 10:07:14 INFO handling exit code: 1
+2025-05-21 10:07:14 INFO handling runtime: 7
+2025-05-21 10:07:14 INFO saving file wandb-summary.json with policy end
+2025-05-21 10:07:14 INFO send defer
+2025-05-21 10:07:14 INFO handle sender defer: 0
+2025-05-21 10:07:14 INFO send defer: 1
+2025-05-21 10:07:14 INFO handle sender defer: 1
+2025-05-21 10:07:14 INFO send defer: 2
+2025-05-21 10:07:14 INFO handle sender defer: 2
+2025-05-21 10:07:14 INFO send defer: 3
+2025-05-21 10:07:14 INFO handle sender defer: 3
+2025-05-21 10:07:14 INFO send defer: 4
+2025-05-21 10:07:14 INFO handle sender defer: 4
+2025-05-21 10:07:14 INFO send defer: 5
+2025-05-21 10:07:14 INFO handle sender defer: 5
+2025-05-21 10:07:14 INFO send defer: 6
+2025-05-21 10:07:14 INFO handle sender defer: 6
+2025-05-21 10:07:14 INFO send defer: 7
+2025-05-21 10:07:14 INFO handle sender defer: 7
+2025-05-21 10:07:14 INFO send defer: 8
+2025-05-21 10:07:14 INFO handle sender defer: 8
+2025-05-21 10:07:14 INFO Attempting to build job artifact
+2025-05-21 10:07:14 WARNING No requirements.txt found, not creating job artifact. See https://docs.wandb.ai/guides/launch/create-job
+2025-05-21 10:07:14 INFO send defer: 9
+2025-05-21 10:07:14 INFO handle sender defer: 9
+2025-05-21 10:07:14 INFO send defer: 10
+2025-05-21 10:07:14 INFO handle sender defer: 10
+2025-05-21 10:07:14 INFO send defer: 11
+2025-05-21 10:07:14 INFO handle sender defer: 11
+2025-05-21 10:07:14 INFO send defer: 12
+2025-05-21 10:07:14 INFO handle sender defer: 12
+2025-05-21 10:07:14 INFO send defer: 13
+2025-05-21 10:07:14 INFO handle sender defer: 13
+2025-05-21 10:07:14 INFO send defer: 14
+2025-05-21 10:07:14 INFO handle sender defer: 14
+2025-05-21 10:07:14 INFO shutting down sender
+2025-05-21 10:07:14 INFO open for scan: /home/featurize/work/UI_PRMD/ex2/wandb/offline-run-20250521_081841-r4ftj925/run-r4ftj925.wandb
+2025-05-21 10:07:14 ERROR 404 response executing GraphQL.
+2025-05-21 10:07:14 ERROR {"errors":[{"message":"sweep 1zg4prry not found","path":["upsertBucket"]}],"data":{"upsertBucket":null}}
+2025-05-21 10:07:14 ERROR It appears that you do not have permission to access the requested resource. Please reach out to the project owner to grant you access. If you have the correct permissions, verify that there are no issues with your networking setup.(Error 404: Not Found)
+Traceback (most recent call last):
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/sdk/lib/retry.py", line 131, in __call__
+    result = self._call_fn(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/sdk/internal/internal_api.py", line 369, in execute
+    return self.client.execute(*args, **kwargs)  # type: ignore
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/vendor/gql-0.2.0/wandb_gql/client.py", line 52, in execute
+    result = self._get_result(document, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/vendor/gql-0.2.0/wandb_gql/client.py", line 60, in _get_result
+    return self.transport.execute(document, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/sdk/lib/gql_request.py", line 59, in execute
+    request.raise_for_status()
+  File "/environment/miniconda3/lib/python3.11/site-packages/requests/models.py", line 1021, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 404 Client Error: Not Found for url: https://api.wandb.ai/graphql
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/sdk/internal/sender.py", line 969, in send_run
+    server_run = self._init_run(run, config_value_dict)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/sdk/internal/sender.py", line 1014, in _init_run
+    server_run, inserted, server_messages = self._api.upsert_run(
+                                            ^^^^^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/apis/normalize.py", line 73, in wrapper
+    raise err
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/apis/normalize.py", line 41, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/sdk/internal/internal_api.py", line 2217, in upsert_run
+    response = self.gql(
+               ^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/sdk/internal/internal_api.py", line 341, in gql
+    ret = self._retry_gql(
+          ^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/sdk/lib/retry.py", line 147, in __call__
+    retry_timedelta_triggered = check_retry_fn(e)
+                                ^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/util.py", line 968, in check_retry_fn
+    return fallback_retry_fn(e)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/util.py", line 910, in no_retry_auth
+    raise CommError(
+wandb.errors.CommError: It appears that you do not have permission to access the requested resource. Please reach out to the project owner to grant you access. If you have the correct permissions, verify that there are no issues with your networking setup.(Error 404: Not Found)
+2025-05-21 10:07:14 INFO saving file wandb-metadata.json with policy now
+2025-05-21 10:07:14 INFO saving file wandb-summary.json with policy end
+2025-05-21 10:07:14 INFO handling exit code: 1
+2025-05-21 10:07:14 INFO handling runtime: 7
+2025-05-21 10:07:14 INFO saving file wandb-summary.json with policy end
+2025-05-21 10:07:14 INFO send defer
+2025-05-21 10:07:14 INFO handle sender defer: 0
+2025-05-21 10:07:14 INFO send defer: 1
+2025-05-21 10:07:14 INFO handle sender defer: 1
+2025-05-21 10:07:14 INFO send defer: 2
+2025-05-21 10:07:14 INFO handle sender defer: 2
+2025-05-21 10:07:14 INFO send defer: 3
+2025-05-21 10:07:14 INFO handle sender defer: 3
+2025-05-21 10:07:14 INFO send defer: 4
+2025-05-21 10:07:14 INFO handle sender defer: 4
+2025-05-21 10:07:14 INFO send defer: 5
+2025-05-21 10:07:14 INFO handle sender defer: 5
+2025-05-21 10:07:14 INFO send defer: 6
+2025-05-21 10:07:14 INFO handle sender defer: 6
+2025-05-21 10:07:14 INFO send defer: 7
+2025-05-21 10:07:14 INFO handle sender defer: 7
+2025-05-21 10:07:14 INFO send defer: 8
+2025-05-21 10:07:14 INFO handle sender defer: 8
+2025-05-21 10:07:14 INFO Attempting to build job artifact
+2025-05-21 10:07:14 WARNING No requirements.txt found, not creating job artifact. See https://docs.wandb.ai/guides/launch/create-job
+2025-05-21 10:07:14 INFO send defer: 9
+2025-05-21 10:07:14 INFO handle sender defer: 9
+2025-05-21 10:07:14 INFO send defer: 10
+2025-05-21 10:07:14 INFO handle sender defer: 10
+2025-05-21 10:07:14 INFO send defer: 11
+2025-05-21 10:07:14 INFO handle sender defer: 11
+2025-05-21 10:07:14 INFO send defer: 12
+2025-05-21 10:07:14 INFO handle sender defer: 12
+2025-05-21 10:07:14 INFO send defer: 13
+2025-05-21 10:07:14 INFO handle sender defer: 13
+2025-05-21 10:07:14 INFO send defer: 14
+2025-05-21 10:07:14 INFO handle sender defer: 14
+2025-05-21 10:07:14 INFO shutting down sender
+2025-05-21 10:07:14 INFO open for scan: /home/featurize/work/UI_PRMD/ex2/wandb/offline-run-20250521_081857-ai6m96px/run-ai6m96px.wandb
+2025-05-21 10:07:15 ERROR 404 response executing GraphQL.
+2025-05-21 10:07:15 ERROR {"errors":[{"message":"sweep 1zg4prry not found","path":["upsertBucket"]}],"data":{"upsertBucket":null}}
+2025-05-21 10:07:15 ERROR It appears that you do not have permission to access the requested resource. Please reach out to the project owner to grant you access. If you have the correct permissions, verify that there are no issues with your networking setup.(Error 404: Not Found)
+Traceback (most recent call last):
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/sdk/lib/retry.py", line 131, in __call__
+    result = self._call_fn(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/sdk/internal/internal_api.py", line 369, in execute
+    return self.client.execute(*args, **kwargs)  # type: ignore
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/vendor/gql-0.2.0/wandb_gql/client.py", line 52, in execute
+    result = self._get_result(document, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/vendor/gql-0.2.0/wandb_gql/client.py", line 60, in _get_result
+    return self.transport.execute(document, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/sdk/lib/gql_request.py", line 59, in execute
+    request.raise_for_status()
+  File "/environment/miniconda3/lib/python3.11/site-packages/requests/models.py", line 1021, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 404 Client Error: Not Found for url: https://api.wandb.ai/graphql
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/sdk/internal/sender.py", line 969, in send_run
+    server_run = self._init_run(run, config_value_dict)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/sdk/internal/sender.py", line 1014, in _init_run
+    server_run, inserted, server_messages = self._api.upsert_run(
+                                            ^^^^^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/apis/normalize.py", line 73, in wrapper
+    raise err
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/apis/normalize.py", line 41, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/sdk/internal/internal_api.py", line 2217, in upsert_run
+    response = self.gql(
+               ^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/sdk/internal/internal_api.py", line 341, in gql
+    ret = self._retry_gql(
+          ^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/sdk/lib/retry.py", line 147, in __call__
+    retry_timedelta_triggered = check_retry_fn(e)
+                                ^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/util.py", line 968, in check_retry_fn
+    return fallback_retry_fn(e)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/util.py", line 910, in no_retry_auth
+    raise CommError(
+wandb.errors.CommError: It appears that you do not have permission to access the requested resource. Please reach out to the project owner to grant you access. If you have the correct permissions, verify that there are no issues with your networking setup.(Error 404: Not Found)
+2025-05-21 10:07:15 INFO saving file wandb-metadata.json with policy now
+2025-05-21 10:07:15 INFO saving file wandb-summary.json with policy end
+2025-05-21 10:07:15 INFO handling exit code: 1
+2025-05-21 10:07:15 INFO handling runtime: 8
+2025-05-21 10:07:15 INFO saving file wandb-summary.json with policy end
+2025-05-21 10:07:15 INFO send defer
+2025-05-21 10:07:15 INFO handle sender defer: 0
+2025-05-21 10:07:15 INFO send defer: 1
+2025-05-21 10:07:15 INFO handle sender defer: 1
+2025-05-21 10:07:15 INFO send defer: 2
+2025-05-21 10:07:15 INFO handle sender defer: 2
+2025-05-21 10:07:15 INFO send defer: 3
+2025-05-21 10:07:15 INFO handle sender defer: 3
+2025-05-21 10:07:15 INFO send defer: 4
+2025-05-21 10:07:15 INFO handle sender defer: 4
+2025-05-21 10:07:15 INFO send defer: 5
+2025-05-21 10:07:15 INFO handle sender defer: 5
+2025-05-21 10:07:15 INFO send defer: 6
+2025-05-21 10:07:15 INFO handle sender defer: 6
+2025-05-21 10:07:15 INFO send defer: 7
+2025-05-21 10:07:15 INFO handle sender defer: 7
+2025-05-21 10:07:15 INFO send defer: 8
+2025-05-21 10:07:15 INFO handle sender defer: 8
+2025-05-21 10:07:15 INFO Attempting to build job artifact
+2025-05-21 10:07:15 WARNING No requirements.txt found, not creating job artifact. See https://docs.wandb.ai/guides/launch/create-job
+2025-05-21 10:07:15 INFO send defer: 9
+2025-05-21 10:07:15 INFO handle sender defer: 9
+2025-05-21 10:07:15 INFO send defer: 10
+2025-05-21 10:07:15 INFO handle sender defer: 10
+2025-05-21 10:07:15 INFO send defer: 11
+2025-05-21 10:07:15 INFO handle sender defer: 11
+2025-05-21 10:07:15 INFO send defer: 12
+2025-05-21 10:07:15 INFO handle sender defer: 12
+2025-05-21 10:07:15 INFO send defer: 13
+2025-05-21 10:07:15 INFO handle sender defer: 13
+2025-05-21 10:07:15 INFO send defer: 14
+2025-05-21 10:07:15 INFO handle sender defer: 14
+2025-05-21 10:07:15 INFO shutting down sender
+2025-05-21 10:07:15 INFO open for scan: /home/featurize/work/UI_PRMD/ex2/wandb/offline-run-20250521_081910-crpxkqug/run-crpxkqug.wandb
+2025-05-21 10:07:16 ERROR 404 response executing GraphQL.
+2025-05-21 10:07:16 ERROR {"errors":[{"message":"sweep 1zg4prry not found","path":["upsertBucket"]}],"data":{"upsertBucket":null}}
+2025-05-21 10:07:16 ERROR It appears that you do not have permission to access the requested resource. Please reach out to the project owner to grant you access. If you have the correct permissions, verify that there are no issues with your networking setup.(Error 404: Not Found)
+Traceback (most recent call last):
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/sdk/lib/retry.py", line 131, in __call__
+    result = self._call_fn(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/sdk/internal/internal_api.py", line 369, in execute
+    return self.client.execute(*args, **kwargs)  # type: ignore
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/vendor/gql-0.2.0/wandb_gql/client.py", line 52, in execute
+    result = self._get_result(document, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/vendor/gql-0.2.0/wandb_gql/client.py", line 60, in _get_result
+    return self.transport.execute(document, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/sdk/lib/gql_request.py", line 59, in execute
+    request.raise_for_status()
+  File "/environment/miniconda3/lib/python3.11/site-packages/requests/models.py", line 1021, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 404 Client Error: Not Found for url: https://api.wandb.ai/graphql
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/sdk/internal/sender.py", line 969, in send_run
+    server_run = self._init_run(run, config_value_dict)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/sdk/internal/sender.py", line 1014, in _init_run
+    server_run, inserted, server_messages = self._api.upsert_run(
+                                            ^^^^^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/apis/normalize.py", line 73, in wrapper
+    raise err
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/apis/normalize.py", line 41, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/sdk/internal/internal_api.py", line 2217, in upsert_run
+    response = self.gql(
+               ^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/sdk/internal/internal_api.py", line 341, in gql
+    ret = self._retry_gql(
+          ^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/sdk/lib/retry.py", line 147, in __call__
+    retry_timedelta_triggered = check_retry_fn(e)
+                                ^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/util.py", line 968, in check_retry_fn
+    return fallback_retry_fn(e)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/util.py", line 910, in no_retry_auth
+    raise CommError(
+wandb.errors.CommError: It appears that you do not have permission to access the requested resource. Please reach out to the project owner to grant you access. If you have the correct permissions, verify that there are no issues with your networking setup.(Error 404: Not Found)
+2025-05-21 10:07:16 INFO saving file wandb-metadata.json with policy now
+2025-05-21 10:07:16 INFO saving file wandb-summary.json with policy end
+2025-05-21 10:07:16 INFO handling exit code: 1
+2025-05-21 10:07:16 INFO handling runtime: 7
+2025-05-21 10:07:16 INFO saving file wandb-summary.json with policy end
+2025-05-21 10:07:16 INFO send defer
+2025-05-21 10:07:16 INFO handle sender defer: 0
+2025-05-21 10:07:16 INFO send defer: 1
+2025-05-21 10:07:16 INFO handle sender defer: 1
+2025-05-21 10:07:16 INFO send defer: 2
+2025-05-21 10:07:16 INFO handle sender defer: 2
+2025-05-21 10:07:16 INFO send defer: 3
+2025-05-21 10:07:16 INFO handle sender defer: 3
+2025-05-21 10:07:16 INFO send defer: 4
+2025-05-21 10:07:16 INFO handle sender defer: 4
+2025-05-21 10:07:16 INFO send defer: 5
+2025-05-21 10:07:16 INFO handle sender defer: 5
+2025-05-21 10:07:16 INFO send defer: 6
+2025-05-21 10:07:16 INFO handle sender defer: 6
+2025-05-21 10:07:16 INFO send defer: 7
+2025-05-21 10:07:16 INFO handle sender defer: 7
+2025-05-21 10:07:16 INFO send defer: 8
+2025-05-21 10:07:16 INFO handle sender defer: 8
+2025-05-21 10:07:16 INFO Attempting to build job artifact
+2025-05-21 10:07:16 WARNING No requirements.txt found, not creating job artifact. See https://docs.wandb.ai/guides/launch/create-job
+2025-05-21 10:07:16 INFO send defer: 9
+2025-05-21 10:07:16 INFO handle sender defer: 9
+2025-05-21 10:07:16 INFO send defer: 10
+2025-05-21 10:07:16 INFO handle sender defer: 10
+2025-05-21 10:07:16 INFO send defer: 11
+2025-05-21 10:07:16 INFO handle sender defer: 11
+2025-05-21 10:07:16 INFO send defer: 12
+2025-05-21 10:07:16 INFO handle sender defer: 12
+2025-05-21 10:07:16 INFO send defer: 13
+2025-05-21 10:07:16 INFO handle sender defer: 13
+2025-05-21 10:07:16 INFO send defer: 14
+2025-05-21 10:07:16 INFO handle sender defer: 14
+2025-05-21 10:07:16 INFO shutting down sender
+2025-05-21 10:07:16 INFO open for scan: /home/featurize/work/UI_PRMD/ex2/wandb/offline-run-20250521_081930-7t1mfd2z/run-7t1mfd2z.wandb
+2025-05-21 10:07:17 ERROR 404 response executing GraphQL.
+2025-05-21 10:07:17 ERROR {"errors":[{"message":"sweep 1zg4prry not found","path":["upsertBucket"]}],"data":{"upsertBucket":null}}
+2025-05-21 10:07:17 ERROR It appears that you do not have permission to access the requested resource. Please reach out to the project owner to grant you access. If you have the correct permissions, verify that there are no issues with your networking setup.(Error 404: Not Found)
+Traceback (most recent call last):
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/sdk/lib/retry.py", line 131, in __call__
+    result = self._call_fn(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/sdk/internal/internal_api.py", line 369, in execute
+    return self.client.execute(*args, **kwargs)  # type: ignore
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/vendor/gql-0.2.0/wandb_gql/client.py", line 52, in execute
+    result = self._get_result(document, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/vendor/gql-0.2.0/wandb_gql/client.py", line 60, in _get_result
+    return self.transport.execute(document, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/sdk/lib/gql_request.py", line 59, in execute
+    request.raise_for_status()
+  File "/environment/miniconda3/lib/python3.11/site-packages/requests/models.py", line 1021, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 404 Client Error: Not Found for url: https://api.wandb.ai/graphql
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/sdk/internal/sender.py", line 969, in send_run
+    server_run = self._init_run(run, config_value_dict)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/sdk/internal/sender.py", line 1014, in _init_run
+    server_run, inserted, server_messages = self._api.upsert_run(
+                                            ^^^^^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/apis/normalize.py", line 73, in wrapper
+    raise err
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/apis/normalize.py", line 41, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/sdk/internal/internal_api.py", line 2217, in upsert_run
+    response = self.gql(
+               ^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/sdk/internal/internal_api.py", line 341, in gql
+    ret = self._retry_gql(
+          ^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/sdk/lib/retry.py", line 147, in __call__
+    retry_timedelta_triggered = check_retry_fn(e)
+                                ^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/util.py", line 968, in check_retry_fn
+    return fallback_retry_fn(e)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/util.py", line 910, in no_retry_auth
+    raise CommError(
+wandb.errors.CommError: It appears that you do not have permission to access the requested resource. Please reach out to the project owner to grant you access. If you have the correct permissions, verify that there are no issues with your networking setup.(Error 404: Not Found)
+2025-05-21 10:07:17 INFO saving file wandb-metadata.json with policy now
+2025-05-21 10:07:17 INFO saving file wandb-summary.json with policy end
+2025-05-21 10:07:17 INFO handling exit code: 1
+2025-05-21 10:07:17 INFO handling runtime: 7
+2025-05-21 10:07:17 INFO saving file wandb-summary.json with policy end
+2025-05-21 10:07:17 INFO send defer
+2025-05-21 10:07:17 INFO handle sender defer: 0
+2025-05-21 10:07:17 INFO send defer: 1
+2025-05-21 10:07:17 INFO handle sender defer: 1
+2025-05-21 10:07:17 INFO send defer: 2
+2025-05-21 10:07:17 INFO handle sender defer: 2
+2025-05-21 10:07:17 INFO send defer: 3
+2025-05-21 10:07:17 INFO handle sender defer: 3
+2025-05-21 10:07:17 INFO send defer: 4
+2025-05-21 10:07:17 INFO handle sender defer: 4
+2025-05-21 10:07:17 INFO send defer: 5
+2025-05-21 10:07:17 INFO handle sender defer: 5
+2025-05-21 10:07:17 INFO send defer: 6
+2025-05-21 10:07:17 INFO handle sender defer: 6
+2025-05-21 10:07:17 INFO send defer: 7
+2025-05-21 10:07:17 INFO handle sender defer: 7
+2025-05-21 10:07:17 INFO send defer: 8
+2025-05-21 10:07:17 INFO handle sender defer: 8
+2025-05-21 10:07:17 INFO Attempting to build job artifact
+2025-05-21 10:07:17 WARNING No requirements.txt found, not creating job artifact. See https://docs.wandb.ai/guides/launch/create-job
+2025-05-21 10:07:17 INFO send defer: 9
+2025-05-21 10:07:17 INFO handle sender defer: 9
+2025-05-21 10:07:17 INFO send defer: 10
+2025-05-21 10:07:17 INFO handle sender defer: 10
+2025-05-21 10:07:17 INFO send defer: 11
+2025-05-21 10:07:17 INFO handle sender defer: 11
+2025-05-21 10:07:17 INFO send defer: 12
+2025-05-21 10:07:17 INFO handle sender defer: 12
+2025-05-21 10:07:17 INFO send defer: 13
+2025-05-21 10:07:17 INFO handle sender defer: 13
+2025-05-21 10:07:17 INFO send defer: 14
+2025-05-21 10:07:17 INFO handle sender defer: 14
+2025-05-21 10:07:17 INFO shutting down sender
+2025-05-21 10:07:17 INFO open for scan: /home/featurize/work/UI_PRMD/ex2/wandb/offline-run-20250521_081951-e5ni2urk/run-e5ni2urk.wandb
+2025-05-21 10:07:18 ERROR 404 response executing GraphQL.
+2025-05-21 10:07:18 ERROR {"errors":[{"message":"sweep 1zg4prry not found","path":["upsertBucket"]}],"data":{"upsertBucket":null}}
+2025-05-21 10:07:18 ERROR It appears that you do not have permission to access the requested resource. Please reach out to the project owner to grant you access. If you have the correct permissions, verify that there are no issues with your networking setup.(Error 404: Not Found)
+Traceback (most recent call last):
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/sdk/lib/retry.py", line 131, in __call__
+    result = self._call_fn(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/sdk/internal/internal_api.py", line 369, in execute
+    return self.client.execute(*args, **kwargs)  # type: ignore
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/vendor/gql-0.2.0/wandb_gql/client.py", line 52, in execute
+    result = self._get_result(document, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/vendor/gql-0.2.0/wandb_gql/client.py", line 60, in _get_result
+    return self.transport.execute(document, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/sdk/lib/gql_request.py", line 59, in execute
+    request.raise_for_status()
+  File "/environment/miniconda3/lib/python3.11/site-packages/requests/models.py", line 1021, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 404 Client Error: Not Found for url: https://api.wandb.ai/graphql
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/sdk/internal/sender.py", line 969, in send_run
+    server_run = self._init_run(run, config_value_dict)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/sdk/internal/sender.py", line 1014, in _init_run
+    server_run, inserted, server_messages = self._api.upsert_run(
+                                            ^^^^^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/apis/normalize.py", line 73, in wrapper
+    raise err
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/apis/normalize.py", line 41, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/sdk/internal/internal_api.py", line 2217, in upsert_run
+    response = self.gql(
+               ^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/sdk/internal/internal_api.py", line 341, in gql
+    ret = self._retry_gql(
+          ^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/sdk/lib/retry.py", line 147, in __call__
+    retry_timedelta_triggered = check_retry_fn(e)
+                                ^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/util.py", line 968, in check_retry_fn
+    return fallback_retry_fn(e)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/util.py", line 910, in no_retry_auth
+    raise CommError(
+wandb.errors.CommError: It appears that you do not have permission to access the requested resource. Please reach out to the project owner to grant you access. If you have the correct permissions, verify that there are no issues with your networking setup.(Error 404: Not Found)
+2025-05-21 10:07:18 INFO saving file wandb-metadata.json with policy now
+2025-05-21 10:07:18 INFO saving file wandb-summary.json with policy end
+2025-05-21 10:07:18 INFO handling exit code: 1
+2025-05-21 10:07:18 INFO handling runtime: 7
+2025-05-21 10:07:18 INFO saving file wandb-summary.json with policy end
+2025-05-21 10:07:18 INFO send defer
+2025-05-21 10:07:18 INFO handle sender defer: 0
+2025-05-21 10:07:18 INFO send defer: 1
+2025-05-21 10:07:18 INFO handle sender defer: 1
+2025-05-21 10:07:18 INFO send defer: 2
+2025-05-21 10:07:18 INFO handle sender defer: 2
+2025-05-21 10:07:18 INFO send defer: 3
+2025-05-21 10:07:18 INFO handle sender defer: 3
+2025-05-21 10:07:18 INFO send defer: 4
+2025-05-21 10:07:18 INFO handle sender defer: 4
+2025-05-21 10:07:18 INFO send defer: 5
+2025-05-21 10:07:18 INFO handle sender defer: 5
+2025-05-21 10:07:18 INFO send defer: 6
+2025-05-21 10:07:18 INFO handle sender defer: 6
+2025-05-21 10:07:18 INFO send defer: 7
+2025-05-21 10:07:18 INFO handle sender defer: 7
+2025-05-21 10:07:18 INFO send defer: 8
+2025-05-21 10:07:18 INFO handle sender defer: 8
+2025-05-21 10:07:18 INFO Attempting to build job artifact
+2025-05-21 10:07:18 WARNING No requirements.txt found, not creating job artifact. See https://docs.wandb.ai/guides/launch/create-job
+2025-05-21 10:07:18 INFO send defer: 9
+2025-05-21 10:07:18 INFO handle sender defer: 9
+2025-05-21 10:07:18 INFO send defer: 10
+2025-05-21 10:07:18 INFO handle sender defer: 10
+2025-05-21 10:07:18 INFO send defer: 11
+2025-05-21 10:07:18 INFO handle sender defer: 11
+2025-05-21 10:07:18 INFO send defer: 12
+2025-05-21 10:07:18 INFO handle sender defer: 12
+2025-05-21 10:07:18 INFO send defer: 13
+2025-05-21 10:07:18 INFO handle sender defer: 13
+2025-05-21 10:07:18 INFO send defer: 14
+2025-05-21 10:07:18 INFO handle sender defer: 14
+2025-05-21 10:07:18 INFO shutting down sender
+2025-05-21 10:07:18 INFO open for scan: /home/featurize/work/UI_PRMD/ex2/wandb/offline-run-20250521_083234-ma1esx95/run-ma1esx95.wandb
+2025-05-21 10:07:18 ERROR 404 response executing GraphQL.
+2025-05-21 10:07:18 ERROR {"errors":[{"message":"sweep fncp8k2a not found","path":["upsertBucket"]}],"data":{"upsertBucket":null}}
+2025-05-21 10:07:18 ERROR It appears that you do not have permission to access the requested resource. Please reach out to the project owner to grant you access. If you have the correct permissions, verify that there are no issues with your networking setup.(Error 404: Not Found)
+Traceback (most recent call last):
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/sdk/lib/retry.py", line 131, in __call__
+    result = self._call_fn(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/sdk/internal/internal_api.py", line 369, in execute
+    return self.client.execute(*args, **kwargs)  # type: ignore
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/vendor/gql-0.2.0/wandb_gql/client.py", line 52, in execute
+    result = self._get_result(document, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/vendor/gql-0.2.0/wandb_gql/client.py", line 60, in _get_result
+    return self.transport.execute(document, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/sdk/lib/gql_request.py", line 59, in execute
+    request.raise_for_status()
+  File "/environment/miniconda3/lib/python3.11/site-packages/requests/models.py", line 1021, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 404 Client Error: Not Found for url: https://api.wandb.ai/graphql
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/sdk/internal/sender.py", line 969, in send_run
+    server_run = self._init_run(run, config_value_dict)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/sdk/internal/sender.py", line 1014, in _init_run
+    server_run, inserted, server_messages = self._api.upsert_run(
+                                            ^^^^^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/apis/normalize.py", line 73, in wrapper
+    raise err
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/apis/normalize.py", line 41, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/sdk/internal/internal_api.py", line 2217, in upsert_run
+    response = self.gql(
+               ^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/sdk/internal/internal_api.py", line 341, in gql
+    ret = self._retry_gql(
+          ^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/sdk/lib/retry.py", line 147, in __call__
+    retry_timedelta_triggered = check_retry_fn(e)
+                                ^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/util.py", line 968, in check_retry_fn
+    return fallback_retry_fn(e)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/util.py", line 910, in no_retry_auth
+    raise CommError(
+wandb.errors.CommError: It appears that you do not have permission to access the requested resource. Please reach out to the project owner to grant you access. If you have the correct permissions, verify that there are no issues with your networking setup.(Error 404: Not Found)
+2025-05-21 10:07:18 INFO saving file wandb-metadata.json with policy now
+2025-05-21 10:07:18 INFO saving file wandb-summary.json with policy end
+2025-05-21 10:07:18 INFO handling exit code: 0
+2025-05-21 10:07:18 INFO handling runtime: 10
+2025-05-21 10:07:18 INFO saving file wandb-summary.json with policy end
+2025-05-21 10:07:18 INFO send defer
+2025-05-21 10:07:18 INFO handle sender defer: 0
+2025-05-21 10:07:18 INFO send defer: 1
+2025-05-21 10:07:18 INFO handle sender defer: 1
+2025-05-21 10:07:18 INFO send defer: 2
+2025-05-21 10:07:18 INFO handle sender defer: 2
+2025-05-21 10:07:18 INFO send defer: 3
+2025-05-21 10:07:18 INFO handle sender defer: 3
+2025-05-21 10:07:18 INFO send defer: 4
+2025-05-21 10:07:18 INFO handle sender defer: 4
+2025-05-21 10:07:18 INFO send defer: 5
+2025-05-21 10:07:18 INFO handle sender defer: 5
+2025-05-21 10:07:18 INFO send defer: 6
+2025-05-21 10:07:18 INFO handle sender defer: 6
+2025-05-21 10:07:18 INFO send defer: 7
+2025-05-21 10:07:18 INFO handle sender defer: 7
+2025-05-21 10:07:18 INFO send defer: 8
+2025-05-21 10:07:18 INFO handle sender defer: 8
+2025-05-21 10:07:18 INFO Attempting to build job artifact
+2025-05-21 10:07:18 WARNING No requirements.txt found, not creating job artifact. See https://docs.wandb.ai/guides/launch/create-job
+2025-05-21 10:07:18 INFO send defer: 9
+2025-05-21 10:07:18 INFO handle sender defer: 9
+2025-05-21 10:07:18 INFO send defer: 10
+2025-05-21 10:07:18 INFO handle sender defer: 10
+2025-05-21 10:07:18 INFO send defer: 11
+2025-05-21 10:07:18 INFO handle sender defer: 11
+2025-05-21 10:07:18 INFO send defer: 12
+2025-05-21 10:07:18 INFO handle sender defer: 12
+2025-05-21 10:07:18 INFO send defer: 13
+2025-05-21 10:07:18 INFO handle sender defer: 13
+2025-05-21 10:07:18 INFO send defer: 14
+2025-05-21 10:07:18 INFO handle sender defer: 14
+2025-05-21 10:07:18 INFO shutting down sender
+2025-05-21 10:07:18 INFO open for scan: /home/featurize/work/UI_PRMD/ex2/wandb/offline-run-20250521_083250-i282ltd8/run-i282ltd8.wandb
+2025-05-21 10:07:19 ERROR 404 response executing GraphQL.
+2025-05-21 10:07:19 ERROR {"errors":[{"message":"sweep fncp8k2a not found","path":["upsertBucket"]}],"data":{"upsertBucket":null}}
+2025-05-21 10:07:19 ERROR It appears that you do not have permission to access the requested resource. Please reach out to the project owner to grant you access. If you have the correct permissions, verify that there are no issues with your networking setup.(Error 404: Not Found)
+Traceback (most recent call last):
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/sdk/lib/retry.py", line 131, in __call__
+    result = self._call_fn(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/sdk/internal/internal_api.py", line 369, in execute
+    return self.client.execute(*args, **kwargs)  # type: ignore
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/vendor/gql-0.2.0/wandb_gql/client.py", line 52, in execute
+    result = self._get_result(document, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/vendor/gql-0.2.0/wandb_gql/client.py", line 60, in _get_result
+    return self.transport.execute(document, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/sdk/lib/gql_request.py", line 59, in execute
+    request.raise_for_status()
+  File "/environment/miniconda3/lib/python3.11/site-packages/requests/models.py", line 1021, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 404 Client Error: Not Found for url: https://api.wandb.ai/graphql
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/sdk/internal/sender.py", line 969, in send_run
+    server_run = self._init_run(run, config_value_dict)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/sdk/internal/sender.py", line 1014, in _init_run
+    server_run, inserted, server_messages = self._api.upsert_run(
+                                            ^^^^^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/apis/normalize.py", line 73, in wrapper
+    raise err
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/apis/normalize.py", line 41, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/sdk/internal/internal_api.py", line 2217, in upsert_run
+    response = self.gql(
+               ^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/sdk/internal/internal_api.py", line 341, in gql
+    ret = self._retry_gql(
+          ^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/sdk/lib/retry.py", line 147, in __call__
+    retry_timedelta_triggered = check_retry_fn(e)
+                                ^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/util.py", line 968, in check_retry_fn
+    return fallback_retry_fn(e)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/util.py", line 910, in no_retry_auth
+    raise CommError(
+wandb.errors.CommError: It appears that you do not have permission to access the requested resource. Please reach out to the project owner to grant you access. If you have the correct permissions, verify that there are no issues with your networking setup.(Error 404: Not Found)
+2025-05-21 10:07:19 INFO saving file wandb-metadata.json with policy now
+2025-05-21 10:07:19 INFO saving file wandb-summary.json with policy end
+2025-05-21 10:07:19 INFO handling exit code: 0
+2025-05-21 10:07:19 INFO handling runtime: 11
+2025-05-21 10:07:19 INFO saving file wandb-summary.json with policy end
+2025-05-21 10:07:19 INFO send defer
+2025-05-21 10:07:19 INFO handle sender defer: 0
+2025-05-21 10:07:19 INFO send defer: 1
+2025-05-21 10:07:19 INFO handle sender defer: 1
+2025-05-21 10:07:19 INFO send defer: 2
+2025-05-21 10:07:19 INFO handle sender defer: 2
+2025-05-21 10:07:19 INFO send defer: 3
+2025-05-21 10:07:19 INFO handle sender defer: 3
+2025-05-21 10:07:19 INFO send defer: 4
+2025-05-21 10:07:19 INFO handle sender defer: 4
+2025-05-21 10:07:19 INFO send defer: 5
+2025-05-21 10:07:19 INFO handle sender defer: 5
+2025-05-21 10:07:19 INFO send defer: 6
+2025-05-21 10:07:19 INFO handle sender defer: 6
+2025-05-21 10:07:19 INFO send defer: 7
+2025-05-21 10:07:19 INFO handle sender defer: 7
+2025-05-21 10:07:19 INFO send defer: 8
+2025-05-21 10:07:19 INFO handle sender defer: 8
+2025-05-21 10:07:19 INFO Attempting to build job artifact
+2025-05-21 10:07:19 WARNING No requirements.txt found, not creating job artifact. See https://docs.wandb.ai/guides/launch/create-job
+2025-05-21 10:07:19 INFO send defer: 9
+2025-05-21 10:07:19 INFO handle sender defer: 9
+2025-05-21 10:07:19 INFO send defer: 10
+2025-05-21 10:07:19 INFO handle sender defer: 10
+2025-05-21 10:07:19 INFO send defer: 11
+2025-05-21 10:07:19 INFO handle sender defer: 11
+2025-05-21 10:07:19 INFO send defer: 12
+2025-05-21 10:07:19 INFO handle sender defer: 12
+2025-05-21 10:07:19 INFO send defer: 13
+2025-05-21 10:07:19 INFO handle sender defer: 13
+2025-05-21 10:07:19 INFO send defer: 14
+2025-05-21 10:07:19 INFO handle sender defer: 14
+2025-05-21 10:07:19 INFO shutting down sender
+2025-05-21 10:07:19 INFO open for scan: /home/featurize/work/UI_PRMD/ex2/wandb/offline-run-20250521_083306-xa7g51l6/run-xa7g51l6.wandb
+2025-05-21 10:07:20 ERROR 404 response executing GraphQL.
+2025-05-21 10:07:20 ERROR {"errors":[{"message":"sweep fncp8k2a not found","path":["upsertBucket"]}],"data":{"upsertBucket":null}}
+2025-05-21 10:07:20 ERROR It appears that you do not have permission to access the requested resource. Please reach out to the project owner to grant you access. If you have the correct permissions, verify that there are no issues with your networking setup.(Error 404: Not Found)
+Traceback (most recent call last):
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/sdk/lib/retry.py", line 131, in __call__
+    result = self._call_fn(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/sdk/internal/internal_api.py", line 369, in execute
+    return self.client.execute(*args, **kwargs)  # type: ignore
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/vendor/gql-0.2.0/wandb_gql/client.py", line 52, in execute
+    result = self._get_result(document, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/vendor/gql-0.2.0/wandb_gql/client.py", line 60, in _get_result
+    return self.transport.execute(document, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/sdk/lib/gql_request.py", line 59, in execute
+    request.raise_for_status()
+  File "/environment/miniconda3/lib/python3.11/site-packages/requests/models.py", line 1021, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 404 Client Error: Not Found for url: https://api.wandb.ai/graphql
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/sdk/internal/sender.py", line 969, in send_run
+    server_run = self._init_run(run, config_value_dict)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/sdk/internal/sender.py", line 1014, in _init_run
+    server_run, inserted, server_messages = self._api.upsert_run(
+                                            ^^^^^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/apis/normalize.py", line 73, in wrapper
+    raise err
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/apis/normalize.py", line 41, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/sdk/internal/internal_api.py", line 2217, in upsert_run
+    response = self.gql(
+               ^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/sdk/internal/internal_api.py", line 341, in gql
+    ret = self._retry_gql(
+          ^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/sdk/lib/retry.py", line 147, in __call__
+    retry_timedelta_triggered = check_retry_fn(e)
+                                ^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/util.py", line 968, in check_retry_fn
+    return fallback_retry_fn(e)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/util.py", line 910, in no_retry_auth
+    raise CommError(
+wandb.errors.CommError: It appears that you do not have permission to access the requested resource. Please reach out to the project owner to grant you access. If you have the correct permissions, verify that there are no issues with your networking setup.(Error 404: Not Found)
+2025-05-21 10:07:20 INFO shutting down sender
+2025-05-21 10:07:20 INFO open for scan: /home/featurize/work/UI_PRMD/ex2/wandb/offline-run-20250521_083437-s44o1gc7/run-s44o1gc7.wandb
+2025-05-21 10:07:21 ERROR 404 response executing GraphQL.
+2025-05-21 10:07:21 ERROR {"errors":[{"message":"sweep fncp8k2a not found","path":["upsertBucket"]}],"data":{"upsertBucket":null}}
+2025-05-21 10:07:21 ERROR It appears that you do not have permission to access the requested resource. Please reach out to the project owner to grant you access. If you have the correct permissions, verify that there are no issues with your networking setup.(Error 404: Not Found)
+Traceback (most recent call last):
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/sdk/lib/retry.py", line 131, in __call__
+    result = self._call_fn(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/sdk/internal/internal_api.py", line 369, in execute
+    return self.client.execute(*args, **kwargs)  # type: ignore
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/vendor/gql-0.2.0/wandb_gql/client.py", line 52, in execute
+    result = self._get_result(document, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/vendor/gql-0.2.0/wandb_gql/client.py", line 60, in _get_result
+    return self.transport.execute(document, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/sdk/lib/gql_request.py", line 59, in execute
+    request.raise_for_status()
+  File "/environment/miniconda3/lib/python3.11/site-packages/requests/models.py", line 1021, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 404 Client Error: Not Found for url: https://api.wandb.ai/graphql
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/sdk/internal/sender.py", line 969, in send_run
+    server_run = self._init_run(run, config_value_dict)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/sdk/internal/sender.py", line 1014, in _init_run
+    server_run, inserted, server_messages = self._api.upsert_run(
+                                            ^^^^^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/apis/normalize.py", line 73, in wrapper
+    raise err
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/apis/normalize.py", line 41, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/sdk/internal/internal_api.py", line 2217, in upsert_run
+    response = self.gql(
+               ^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/sdk/internal/internal_api.py", line 341, in gql
+    ret = self._retry_gql(
+          ^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/sdk/lib/retry.py", line 147, in __call__
+    retry_timedelta_triggered = check_retry_fn(e)
+                                ^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/util.py", line 968, in check_retry_fn
+    return fallback_retry_fn(e)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/util.py", line 910, in no_retry_auth
+    raise CommError(
+wandb.errors.CommError: It appears that you do not have permission to access the requested resource. Please reach out to the project owner to grant you access. If you have the correct permissions, verify that there are no issues with your networking setup.(Error 404: Not Found)
+2025-05-21 10:07:21 INFO saving file wandb-metadata.json with policy now
+2025-05-21 10:07:21 INFO saving file wandb-summary.json with policy end
+2025-05-21 10:07:21 INFO handling exit code: 1
+2025-05-21 10:07:21 INFO handling runtime: 8
+2025-05-21 10:07:21 INFO saving file wandb-summary.json with policy end
+2025-05-21 10:07:21 INFO send defer
+2025-05-21 10:07:21 INFO handle sender defer: 0
+2025-05-21 10:07:21 INFO send defer: 1
+2025-05-21 10:07:21 INFO handle sender defer: 1
+2025-05-21 10:07:21 INFO send defer: 2
+2025-05-21 10:07:21 INFO handle sender defer: 2
+2025-05-21 10:07:21 INFO send defer: 3
+2025-05-21 10:07:21 INFO handle sender defer: 3
+2025-05-21 10:07:21 INFO send defer: 4
+2025-05-21 10:07:21 INFO handle sender defer: 4
+2025-05-21 10:07:21 INFO send defer: 5
+2025-05-21 10:07:21 INFO handle sender defer: 5
+2025-05-21 10:07:21 INFO send defer: 6
+2025-05-21 10:07:21 INFO handle sender defer: 6
+2025-05-21 10:07:21 INFO send defer: 7
+2025-05-21 10:07:21 INFO handle sender defer: 7
+2025-05-21 10:07:21 INFO send defer: 8
+2025-05-21 10:07:21 INFO handle sender defer: 8
+2025-05-21 10:07:21 INFO Attempting to build job artifact
+2025-05-21 10:07:21 WARNING No requirements.txt found, not creating job artifact. See https://docs.wandb.ai/guides/launch/create-job
+2025-05-21 10:07:21 INFO send defer: 9
+2025-05-21 10:07:21 INFO handle sender defer: 9
+2025-05-21 10:07:21 INFO send defer: 10
+2025-05-21 10:07:21 INFO handle sender defer: 10
+2025-05-21 10:07:21 INFO send defer: 11
+2025-05-21 10:07:21 INFO handle sender defer: 11
+2025-05-21 10:07:21 INFO send defer: 12
+2025-05-21 10:07:21 INFO handle sender defer: 12
+2025-05-21 10:07:21 INFO send defer: 13
+2025-05-21 10:07:21 INFO handle sender defer: 13
+2025-05-21 10:07:21 INFO send defer: 14
+2025-05-21 10:07:21 INFO handle sender defer: 14
+2025-05-21 10:07:21 INFO shutting down sender
+2025-05-21 10:07:21 INFO open for scan: /home/featurize/work/UI_PRMD/ex2/wandb/offline-run-20250521_083458-0dqevkab/run-0dqevkab.wandb
+2025-05-21 10:07:21 INFO open for scan: /home/featurize/work/UI_PRMD/ex2/wandb/offline-run-20250521_085023-pk77xvbo/run-pk77xvbo.wandb
+2025-05-21 10:07:22 INFO watching files in: /home/featurize/work/UI_PRMD/ex2/wandb/offline-run-20250521_085023-pk77xvbo/files
+2025-05-21 10:07:22 INFO run started: pk77xvbo with start time 1747817424.004459
+2025-05-21 10:07:22 INFO saving file wandb-metadata.json with policy now
+2025-05-21 10:07:22 INFO saving file wandb-summary.json with policy end
+2025-05-21 10:07:22 INFO handling exit code: 0
+2025-05-21 10:07:22 INFO handling runtime: 13
+2025-05-21 10:07:22 INFO saving file wandb-summary.json with policy end
+2025-05-21 10:07:22 INFO send defer
+2025-05-21 10:07:22 INFO handle sender defer: 0
+2025-05-21 10:07:22 INFO send defer: 1
+2025-05-21 10:07:22 INFO handle sender defer: 1
+2025-05-21 10:07:22 INFO send defer: 2
+2025-05-21 10:07:22 INFO handle sender defer: 2
+2025-05-21 10:07:22 INFO send defer: 3
+2025-05-21 10:07:22 INFO handle sender defer: 3
+2025-05-21 10:07:22 INFO send defer: 4
+2025-05-21 10:07:22 INFO handle sender defer: 4
+2025-05-21 10:07:22 INFO send defer: 5
+2025-05-21 10:07:22 INFO handle sender defer: 5
+2025-05-21 10:07:22 INFO send defer: 6
+2025-05-21 10:07:22 INFO handle sender defer: 6
+2025-05-21 10:07:23 INFO send defer: 7
+2025-05-21 10:07:23 INFO handle sender defer: 7
+2025-05-21 10:07:23 ERROR upload_file exception https://storage.googleapis.com/wandb-production.appspot.com/maker220616-changchun-university/sweep_for_ex2/pk77xvbo/wandb-metadata.json?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=gorilla-files-url-signer-man%40wandb-production.iam.gserviceaccount.com%2F20250521%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20250521T100722Z&X-Goog-Expires=86399&X-Goog-Signature=52c187e6e7a731d3e1231a83c7ed0b3ec6e80b703e0f4f18e46df0f626a5b4c25c4936abd27326608619935cc10331feeb36fded136d3bff6a8d002f9701ea6355d1136c504b1869522024257ba45d8b49d757d34ff6f948228cdacc8827d3e682c14831a253310360977b702f384901c8549b961956cab4d4e1ced74d4f889066efc5e34b1b6237266798070e9da477f2eb1236f9cf7d3c6956e7cbbce12f6a5a4ac0255718241773f5bc51bdefe56258aa004e904713a0c3c2071dfb731cb01587a3242d3796fec2028165db1a7b124618c7c9d899c22d50d775efaf4ec1391f2df74677d51d92b560eb0bf23a24427d413f64bb5e028d80c323eb91203574&X-Goog-SignedHeaders=host&X-User=maker220616: HTTPSConnectionPool(host='storage.googleapis.com', port=443): Max retries exceeded with url: /wandb-production.appspot.com/maker220616-changchun-university/sweep_for_ex2/pk77xvbo/wandb-metadata.json?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=gorilla-files-url-signer-man%40wandb-production.iam.gserviceaccount.com%2F20250521%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20250521T100722Z&X-Goog-Expires=86399&X-Goog-Signature=52c187e6e7a731d3e1231a83c7ed0b3ec6e80b703e0f4f18e46df0f626a5b4c25c4936abd27326608619935cc10331feeb36fded136d3bff6a8d002f9701ea6355d1136c504b1869522024257ba45d8b49d757d34ff6f948228cdacc8827d3e682c14831a253310360977b702f384901c8549b961956cab4d4e1ced74d4f889066efc5e34b1b6237266798070e9da477f2eb1236f9cf7d3c6956e7cbbce12f6a5a4ac0255718241773f5bc51bdefe56258aa004e904713a0c3c2071dfb731cb01587a3242d3796fec2028165db1a7b124618c7c9d899c22d50d775efaf4ec1391f2df74677d51d92b560eb0bf23a24427d413f64bb5e028d80c323eb91203574&X-Goog-SignedHeaders=host&X-User=maker220616 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)')))
+2025-05-21 10:07:23 ERROR upload_file request headers: {'User-Agent': 'python-requests/2.31.0', 'Accept-Encoding': 'gzip, deflate, br, zstd', 'Accept': '*/*', 'Connection': 'keep-alive', 'Content-Length': '3040'}
+2025-05-21 10:07:23 ERROR upload_file response body: 
+2025-05-21 10:07:23 INFO file/dir modified: /home/featurize/work/UI_PRMD/ex2/wandb/offline-run-20250521_085023-pk77xvbo/files/config.yaml
+2025-05-21 10:07:23 INFO file/dir modified: /home/featurize/work/UI_PRMD/ex2/wandb/offline-run-20250521_085023-pk77xvbo/files/wandb-summary.json
+2025-05-21 10:07:23 INFO file/dir created: /home/featurize/work/UI_PRMD/ex2/wandb/offline-run-20250521_085023-pk77xvbo/files/output.log
+2025-05-21 10:07:24 ERROR upload_file exception https://storage.googleapis.com/wandb-production.appspot.com/maker220616-changchun-university/sweep_for_ex2/pk77xvbo/wandb-metadata.json?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=gorilla-files-url-signer-man%40wandb-production.iam.gserviceaccount.com%2F20250521%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20250521T100722Z&X-Goog-Expires=86399&X-Goog-Signature=52c187e6e7a731d3e1231a83c7ed0b3ec6e80b703e0f4f18e46df0f626a5b4c25c4936abd27326608619935cc10331feeb36fded136d3bff6a8d002f9701ea6355d1136c504b1869522024257ba45d8b49d757d34ff6f948228cdacc8827d3e682c14831a253310360977b702f384901c8549b961956cab4d4e1ced74d4f889066efc5e34b1b6237266798070e9da477f2eb1236f9cf7d3c6956e7cbbce12f6a5a4ac0255718241773f5bc51bdefe56258aa004e904713a0c3c2071dfb731cb01587a3242d3796fec2028165db1a7b124618c7c9d899c22d50d775efaf4ec1391f2df74677d51d92b560eb0bf23a24427d413f64bb5e028d80c323eb91203574&X-Goog-SignedHeaders=host&X-User=maker220616: HTTPSConnectionPool(host='storage.googleapis.com', port=443): Max retries exceeded with url: /wandb-production.appspot.com/maker220616-changchun-university/sweep_for_ex2/pk77xvbo/wandb-metadata.json?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=gorilla-files-url-signer-man%40wandb-production.iam.gserviceaccount.com%2F20250521%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20250521T100722Z&X-Goog-Expires=86399&X-Goog-Signature=52c187e6e7a731d3e1231a83c7ed0b3ec6e80b703e0f4f18e46df0f626a5b4c25c4936abd27326608619935cc10331feeb36fded136d3bff6a8d002f9701ea6355d1136c504b1869522024257ba45d8b49d757d34ff6f948228cdacc8827d3e682c14831a253310360977b702f384901c8549b961956cab4d4e1ced74d4f889066efc5e34b1b6237266798070e9da477f2eb1236f9cf7d3c6956e7cbbce12f6a5a4ac0255718241773f5bc51bdefe56258aa004e904713a0c3c2071dfb731cb01587a3242d3796fec2028165db1a7b124618c7c9d899c22d50d775efaf4ec1391f2df74677d51d92b560eb0bf23a24427d413f64bb5e028d80c323eb91203574&X-Goog-SignedHeaders=host&X-User=maker220616 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)')))
+2025-05-21 10:07:24 ERROR upload_file request headers: {'User-Agent': 'python-requests/2.31.0', 'Accept-Encoding': 'gzip, deflate, br, zstd', 'Accept': '*/*', 'Connection': 'keep-alive', 'Content-Length': '3040'}
+2025-05-21 10:07:24 ERROR upload_file response body: 
+2025-05-21 10:07:24 INFO send defer: 8
+2025-05-21 10:07:24 INFO handle sender defer: 8
+2025-05-21 10:07:24 INFO send defer: 9
+2025-05-21 10:07:24 INFO handle sender defer: 9
+2025-05-21 10:07:24 INFO shutting down directory watcher
+2025-05-21 10:07:25 INFO file/dir modified: /home/featurize/work/UI_PRMD/ex2/wandb/offline-run-20250521_085023-pk77xvbo/files/output.log
+2025-05-21 10:07:25 INFO scan: /home/featurize/work/UI_PRMD/ex2/wandb/offline-run-20250521_085023-pk77xvbo/files
+2025-05-21 10:07:25 INFO scan save: /home/featurize/work/UI_PRMD/ex2/wandb/offline-run-20250521_085023-pk77xvbo/files/wandb-metadata.json wandb-metadata.json
+2025-05-21 10:07:25 INFO scan save: /home/featurize/work/UI_PRMD/ex2/wandb/offline-run-20250521_085023-pk77xvbo/files/output.log output.log
+2025-05-21 10:07:25 INFO scan save: /home/featurize/work/UI_PRMD/ex2/wandb/offline-run-20250521_085023-pk77xvbo/files/wandb-summary.json wandb-summary.json
+2025-05-21 10:07:25 INFO scan save: /home/featurize/work/UI_PRMD/ex2/wandb/offline-run-20250521_085023-pk77xvbo/files/conda-environment.yaml conda-environment.yaml
+2025-05-21 10:07:25 INFO scan save: /home/featurize/work/UI_PRMD/ex2/wandb/offline-run-20250521_085023-pk77xvbo/files/config.yaml config.yaml
+2025-05-21 10:07:25 INFO send defer: 10
+2025-05-21 10:07:25 INFO handle sender defer: 10
+2025-05-21 10:07:25 INFO shutting down file pusher
+2025-05-21 10:07:25 INFO shutting down sender
+2025-05-21 10:07:25 INFO shutting down file pusher
+2025-05-21 10:07:25 INFO waiting for file pusher
+2025-05-21 10:07:25 ERROR upload_file exception https://storage.googleapis.com/wandb-production.appspot.com/maker220616-changchun-university/sweep_for_ex2/pk77xvbo/output.log?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=gorilla-files-url-signer-man%40wandb-production.iam.gserviceaccount.com%2F20250521%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20250521T100725Z&X-Goog-Expires=86399&X-Goog-Signature=9b2ed3b8c29614a63d0df07f23531ca341c7cf923787514b3b352ba0f3685f57cd124cfe16a9bfa91317f465893d114013cc6414cffe9c595f15a4f213ca961157517d19c11efdc863d68d73e1134becdbd4bb338b526ab75d18e4017c0fc0e3c59b6753d8396da705cf9a31429c01c5278d9654b7e073236f5939c51caee4513f58303f749a7ce92333b772c27cecbadd3704e8fd7020c967166b1b145e5548bfcc4f2a6a27568770ccfa0ed90b19b9a7ebaf1a9d0451275b5fd48cac910507d6a459157c03089b5123cc65004b084dfcbef0070e1dd5642b36cbed9cecde5420b5d3ae0ec71d7185180131c8ce88920249f2e86226ca1c2a7f03d87178b75c&X-Goog-SignedHeaders=host&X-User=maker220616: HTTPSConnectionPool(host='storage.googleapis.com', port=443): Max retries exceeded with url: /wandb-production.appspot.com/maker220616-changchun-university/sweep_for_ex2/pk77xvbo/output.log?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=gorilla-files-url-signer-man%40wandb-production.iam.gserviceaccount.com%2F20250521%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20250521T100725Z&X-Goog-Expires=86399&X-Goog-Signature=9b2ed3b8c29614a63d0df07f23531ca341c7cf923787514b3b352ba0f3685f57cd124cfe16a9bfa91317f465893d114013cc6414cffe9c595f15a4f213ca961157517d19c11efdc863d68d73e1134becdbd4bb338b526ab75d18e4017c0fc0e3c59b6753d8396da705cf9a31429c01c5278d9654b7e073236f5939c51caee4513f58303f749a7ce92333b772c27cecbadd3704e8fd7020c967166b1b145e5548bfcc4f2a6a27568770ccfa0ed90b19b9a7ebaf1a9d0451275b5fd48cac910507d6a459157c03089b5123cc65004b084dfcbef0070e1dd5642b36cbed9cecde5420b5d3ae0ec71d7185180131c8ce88920249f2e86226ca1c2a7f03d87178b75c&X-Goog-SignedHeaders=host&X-User=maker220616 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)')))
+2025-05-21 10:07:25 ERROR upload_file request headers: {'User-Agent': 'python-requests/2.31.0', 'Accept-Encoding': 'gzip, deflate, br, zstd', 'Accept': '*/*', 'Connection': 'keep-alive', 'Content-Length': '2165'}
+2025-05-21 10:07:25 ERROR upload_file response body: 
+2025-05-21 10:07:25 ERROR upload_file exception https://storage.googleapis.com/wandb-production.appspot.com/maker220616-changchun-university/sweep_for_ex2/pk77xvbo/wandb-summary.json?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=gorilla-files-url-signer-man%40wandb-production.iam.gserviceaccount.com%2F20250521%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20250521T100725Z&X-Goog-Expires=86399&X-Goog-Signature=04b750e71fd3212187ebede8d2055a2f3e21a684c51bd271c227746e2bc5368938f4bbbee977c06c8ae949a9bba4dabf5cb0f1417f376e835c18b6759ee4ee32a489a3e9dec5bbbf42814ea610253d60164eeb4336a0c2c5a071e3da9e510677a8a17b1e708a4725cab951c79c00f7390e986e1ee4f203dc651dd40ad47d76f809ca585e97e2e0932a896aef7cd0306d21a89e16906d605c4dcf29aa4072f6a49caa3c6d7545f0a5794534cfd8fb8109d7b4ceab3b8d5c41c5f4e2f1c2debaf6b3baba6c8c79247639d61c2c7c8208666ac34d405322953e94941634962ad1a3f7ac4493a82b367ee0208a625d7dc96285b7dfe636feba27d70c06bbf211ab09&X-Goog-SignedHeaders=host&X-User=maker220616: HTTPSConnectionPool(host='storage.googleapis.com', port=443): Max retries exceeded with url: /wandb-production.appspot.com/maker220616-changchun-university/sweep_for_ex2/pk77xvbo/wandb-summary.json?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=gorilla-files-url-signer-man%40wandb-production.iam.gserviceaccount.com%2F20250521%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20250521T100725Z&X-Goog-Expires=86399&X-Goog-Signature=04b750e71fd3212187ebede8d2055a2f3e21a684c51bd271c227746e2bc5368938f4bbbee977c06c8ae949a9bba4dabf5cb0f1417f376e835c18b6759ee4ee32a489a3e9dec5bbbf42814ea610253d60164eeb4336a0c2c5a071e3da9e510677a8a17b1e708a4725cab951c79c00f7390e986e1ee4f203dc651dd40ad47d76f809ca585e97e2e0932a896aef7cd0306d21a89e16906d605c4dcf29aa4072f6a49caa3c6d7545f0a5794534cfd8fb8109d7b4ceab3b8d5c41c5f4e2f1c2debaf6b3baba6c8c79247639d61c2c7c8208666ac34d405322953e94941634962ad1a3f7ac4493a82b367ee0208a625d7dc96285b7dfe636feba27d70c06bbf211ab09&X-Goog-SignedHeaders=host&X-User=maker220616 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)')))
+2025-05-21 10:07:25 ERROR upload_file request headers: {'User-Agent': 'python-requests/2.31.0', 'Accept-Encoding': 'gzip, deflate, br, zstd', 'Accept': '*/*', 'Connection': 'keep-alive', 'Content-Length': '351'}
+2025-05-21 10:07:25 ERROR upload_file response body: 
+2025-05-21 10:07:25 ERROR upload_file exception https://storage.googleapis.com/wandb-production.appspot.com/maker220616-changchun-university/sweep_for_ex2/pk77xvbo/conda-environment.yaml?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=gorilla-files-url-signer-man%40wandb-production.iam.gserviceaccount.com%2F20250521%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20250521T100725Z&X-Goog-Expires=86399&X-Goog-Signature=6f75b897e09ad41d83d888239d659abcec4cbb14fecc49596e3b65361701e9657960d776cfdb651fc2af5b169521195d9dacedfd3de080e02e5ad204bfad46c0ce08a94c4ab943085993105dce4ad6a83b60319777ef6ad768502bd11e1acf0319c68a5e77ad3d881b4111bde6e0a238605eff6a609ee71716a38d4860f75791bdbb0cfde9c54aef634d545837ca19aa2e0d766578c78c2aaf2870165aeac9fda37b11f55729deca52aa99a7f80daf7d418a987046ddbef0c957539f16d8e4671191d24d455cd2b67c00dc827c0c78d9b54e550fe0095440a1b96d1e1d0d5f21a2b7501a5c18b4f1b4dbe7e4dba9f285ca314bcbfd22469eec364441a47e2676&X-Goog-SignedHeaders=host&X-User=maker220616: HTTPSConnectionPool(host='storage.googleapis.com', port=443): Max retries exceeded with url: /wandb-production.appspot.com/maker220616-changchun-university/sweep_for_ex2/pk77xvbo/conda-environment.yaml?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=gorilla-files-url-signer-man%40wandb-production.iam.gserviceaccount.com%2F20250521%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20250521T100725Z&X-Goog-Expires=86399&X-Goog-Signature=6f75b897e09ad41d83d888239d659abcec4cbb14fecc49596e3b65361701e9657960d776cfdb651fc2af5b169521195d9dacedfd3de080e02e5ad204bfad46c0ce08a94c4ab943085993105dce4ad6a83b60319777ef6ad768502bd11e1acf0319c68a5e77ad3d881b4111bde6e0a238605eff6a609ee71716a38d4860f75791bdbb0cfde9c54aef634d545837ca19aa2e0d766578c78c2aaf2870165aeac9fda37b11f55729deca52aa99a7f80daf7d418a987046ddbef0c957539f16d8e4671191d24d455cd2b67c00dc827c0c78d9b54e550fe0095440a1b96d1e1d0d5f21a2b7501a5c18b4f1b4dbe7e4dba9f285ca314bcbfd22469eec364441a47e2676&X-Goog-SignedHeaders=host&X-User=maker220616 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)')))
+2025-05-21 10:07:25 ERROR upload_file request headers: {'User-Agent': 'python-requests/2.31.0', 'Accept-Encoding': 'gzip, deflate, br, zstd', 'Accept': '*/*', 'Connection': 'keep-alive', 'Content-Length': '7099'}
+2025-05-21 10:07:25 ERROR upload_file response body: 
+2025-05-21 10:07:26 ERROR upload_file exception https://storage.googleapis.com/wandb-production.appspot.com/maker220616-changchun-university/sweep_for_ex2/pk77xvbo/config.yaml?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=gorilla-files-url-signer-man%40wandb-production.iam.gserviceaccount.com%2F20250521%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20250521T100725Z&X-Goog-Expires=86399&X-Goog-Signature=6aa89f0d8d58b93a12e0fe694b8016766e875ec6535b2d3ce209ec5b7084f4065792c00ba61d0f8db251bdf1b09058407d01b338a4a3aac71950a4f721d6510ecc6c7b220cbb1fe1688cd65111aa08a373cc69ca689142532faf08dc685bddda29886017b762cf5fc5d09085899ddbd83576040665c94585fe8ac1f86cbfacc561f24a1f5f732dee3f6a1a8dd6621fd7e17962a070160d8f5111c74b35518d56ff729705a1d6491be1dbab077b7d2cfab3d57e16b7236de2d3f2877b2fd5aec71a46dc648ff90cdf583adda603c050d401c6aa9bb2109b757148f4e27ef10522768a3172bec3e69822255564588407b5d9a2d5fae0239fef4ce26e3fd7c4500c&X-Goog-SignedHeaders=host&X-User=maker220616: HTTPSConnectionPool(host='storage.googleapis.com', port=443): Max retries exceeded with url: /wandb-production.appspot.com/maker220616-changchun-university/sweep_for_ex2/pk77xvbo/config.yaml?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=gorilla-files-url-signer-man%40wandb-production.iam.gserviceaccount.com%2F20250521%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20250521T100725Z&X-Goog-Expires=86399&X-Goog-Signature=6aa89f0d8d58b93a12e0fe694b8016766e875ec6535b2d3ce209ec5b7084f4065792c00ba61d0f8db251bdf1b09058407d01b338a4a3aac71950a4f721d6510ecc6c7b220cbb1fe1688cd65111aa08a373cc69ca689142532faf08dc685bddda29886017b762cf5fc5d09085899ddbd83576040665c94585fe8ac1f86cbfacc561f24a1f5f732dee3f6a1a8dd6621fd7e17962a070160d8f5111c74b35518d56ff729705a1d6491be1dbab077b7d2cfab3d57e16b7236de2d3f2877b2fd5aec71a46dc648ff90cdf583adda603c050d401c6aa9bb2109b757148f4e27ef10522768a3172bec3e69822255564588407b5d9a2d5fae0239fef4ce26e3fd7c4500c&X-Goog-SignedHeaders=host&X-User=maker220616 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)')))
+2025-05-21 10:07:26 ERROR upload_file request headers: {'User-Agent': 'python-requests/2.31.0', 'Accept-Encoding': 'gzip, deflate, br, zstd', 'Accept': '*/*', 'Connection': 'keep-alive', 'Content-Length': '909'}
+2025-05-21 10:07:26 ERROR upload_file response body: 
+2025-05-21 10:07:26 ERROR upload_file exception https://storage.googleapis.com/wandb-production.appspot.com/maker220616-changchun-university/sweep_for_ex2/pk77xvbo/wandb-metadata.json?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=gorilla-files-url-signer-man%40wandb-production.iam.gserviceaccount.com%2F20250521%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20250521T100722Z&X-Goog-Expires=86399&X-Goog-Signature=52c187e6e7a731d3e1231a83c7ed0b3ec6e80b703e0f4f18e46df0f626a5b4c25c4936abd27326608619935cc10331feeb36fded136d3bff6a8d002f9701ea6355d1136c504b1869522024257ba45d8b49d757d34ff6f948228cdacc8827d3e682c14831a253310360977b702f384901c8549b961956cab4d4e1ced74d4f889066efc5e34b1b6237266798070e9da477f2eb1236f9cf7d3c6956e7cbbce12f6a5a4ac0255718241773f5bc51bdefe56258aa004e904713a0c3c2071dfb731cb01587a3242d3796fec2028165db1a7b124618c7c9d899c22d50d775efaf4ec1391f2df74677d51d92b560eb0bf23a24427d413f64bb5e028d80c323eb91203574&X-Goog-SignedHeaders=host&X-User=maker220616: HTTPSConnectionPool(host='storage.googleapis.com', port=443): Max retries exceeded with url: /wandb-production.appspot.com/maker220616-changchun-university/sweep_for_ex2/pk77xvbo/wandb-metadata.json?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=gorilla-files-url-signer-man%40wandb-production.iam.gserviceaccount.com%2F20250521%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20250521T100722Z&X-Goog-Expires=86399&X-Goog-Signature=52c187e6e7a731d3e1231a83c7ed0b3ec6e80b703e0f4f18e46df0f626a5b4c25c4936abd27326608619935cc10331feeb36fded136d3bff6a8d002f9701ea6355d1136c504b1869522024257ba45d8b49d757d34ff6f948228cdacc8827d3e682c14831a253310360977b702f384901c8549b961956cab4d4e1ced74d4f889066efc5e34b1b6237266798070e9da477f2eb1236f9cf7d3c6956e7cbbce12f6a5a4ac0255718241773f5bc51bdefe56258aa004e904713a0c3c2071dfb731cb01587a3242d3796fec2028165db1a7b124618c7c9d899c22d50d775efaf4ec1391f2df74677d51d92b560eb0bf23a24427d413f64bb5e028d80c323eb91203574&X-Goog-SignedHeaders=host&X-User=maker220616 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)')))
+2025-05-21 10:07:26 ERROR upload_file request headers: {'User-Agent': 'python-requests/2.31.0', 'Accept-Encoding': 'gzip, deflate, br, zstd', 'Accept': '*/*', 'Connection': 'keep-alive', 'Content-Length': '3040'}
+2025-05-21 10:07:26 ERROR upload_file response body: 
+2025-05-21 10:07:27 ERROR upload_file exception https://storage.googleapis.com/wandb-production.appspot.com/maker220616-changchun-university/sweep_for_ex2/pk77xvbo/output.log?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=gorilla-files-url-signer-man%40wandb-production.iam.gserviceaccount.com%2F20250521%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20250521T100725Z&X-Goog-Expires=86399&X-Goog-Signature=9b2ed3b8c29614a63d0df07f23531ca341c7cf923787514b3b352ba0f3685f57cd124cfe16a9bfa91317f465893d114013cc6414cffe9c595f15a4f213ca961157517d19c11efdc863d68d73e1134becdbd4bb338b526ab75d18e4017c0fc0e3c59b6753d8396da705cf9a31429c01c5278d9654b7e073236f5939c51caee4513f58303f749a7ce92333b772c27cecbadd3704e8fd7020c967166b1b145e5548bfcc4f2a6a27568770ccfa0ed90b19b9a7ebaf1a9d0451275b5fd48cac910507d6a459157c03089b5123cc65004b084dfcbef0070e1dd5642b36cbed9cecde5420b5d3ae0ec71d7185180131c8ce88920249f2e86226ca1c2a7f03d87178b75c&X-Goog-SignedHeaders=host&X-User=maker220616: HTTPSConnectionPool(host='storage.googleapis.com', port=443): Max retries exceeded with url: /wandb-production.appspot.com/maker220616-changchun-university/sweep_for_ex2/pk77xvbo/output.log?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=gorilla-files-url-signer-man%40wandb-production.iam.gserviceaccount.com%2F20250521%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20250521T100725Z&X-Goog-Expires=86399&X-Goog-Signature=9b2ed3b8c29614a63d0df07f23531ca341c7cf923787514b3b352ba0f3685f57cd124cfe16a9bfa91317f465893d114013cc6414cffe9c595f15a4f213ca961157517d19c11efdc863d68d73e1134becdbd4bb338b526ab75d18e4017c0fc0e3c59b6753d8396da705cf9a31429c01c5278d9654b7e073236f5939c51caee4513f58303f749a7ce92333b772c27cecbadd3704e8fd7020c967166b1b145e5548bfcc4f2a6a27568770ccfa0ed90b19b9a7ebaf1a9d0451275b5fd48cac910507d6a459157c03089b5123cc65004b084dfcbef0070e1dd5642b36cbed9cecde5420b5d3ae0ec71d7185180131c8ce88920249f2e86226ca1c2a7f03d87178b75c&X-Goog-SignedHeaders=host&X-User=maker220616 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)')))
+2025-05-21 10:07:27 ERROR upload_file request headers: {'User-Agent': 'python-requests/2.31.0', 'Accept-Encoding': 'gzip, deflate, br, zstd', 'Accept': '*/*', 'Connection': 'keep-alive', 'Content-Length': '2165'}
+2025-05-21 10:07:27 ERROR upload_file response body: 
+2025-05-21 10:07:27 INFO Retry attempt failed:
+urllib3.exceptions.SSLError: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/environment/miniconda3/lib/python3.11/site-packages/requests/adapters.py", line 486, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/urllib3/connectionpool.py", line 844, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/urllib3/util/retry.py", line 515, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='storage.googleapis.com', port=443): Max retries exceeded with url: /wandb-production.appspot.com/maker220616-changchun-university/sweep_for_ex2/pk77xvbo/output.log?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=gorilla-files-url-signer-man%40wandb-production.iam.gserviceaccount.com%2F20250521%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20250521T100725Z&X-Goog-Expires=86399&X-Goog-Signature=9b2ed3b8c29614a63d0df07f23531ca341c7cf923787514b3b352ba0f3685f57cd124cfe16a9bfa91317f465893d114013cc6414cffe9c595f15a4f213ca961157517d19c11efdc863d68d73e1134becdbd4bb338b526ab75d18e4017c0fc0e3c59b6753d8396da705cf9a31429c01c5278d9654b7e073236f5939c51caee4513f58303f749a7ce92333b772c27cecbadd3704e8fd7020c967166b1b145e5548bfcc4f2a6a27568770ccfa0ed90b19b9a7ebaf1a9d0451275b5fd48cac910507d6a459157c03089b5123cc65004b084dfcbef0070e1dd5642b36cbed9cecde5420b5d3ae0ec71d7185180131c8ce88920249f2e86226ca1c2a7f03d87178b75c&X-Goog-SignedHeaders=host&X-User=maker220616 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)')))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/sdk/internal/internal_api.py", line 2760, in upload_file
+    response = self._upload_file_session.put(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/requests/sessions.py", line 649, in put
+    return self.request("PUT", url, data=data, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/requests/sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/requests/sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/requests/adapters.py", line 517, in send
+    raise SSLError(e, request=request)
+requests.exceptions.SSLError: HTTPSConnectionPool(host='storage.googleapis.com', port=443): Max retries exceeded with url: /wandb-production.appspot.com/maker220616-changchun-university/sweep_for_ex2/pk77xvbo/output.log?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=gorilla-files-url-signer-man%40wandb-production.iam.gserviceaccount.com%2F20250521%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20250521T100725Z&X-Goog-Expires=86399&X-Goog-Signature=9b2ed3b8c29614a63d0df07f23531ca341c7cf923787514b3b352ba0f3685f57cd124cfe16a9bfa91317f465893d114013cc6414cffe9c595f15a4f213ca961157517d19c11efdc863d68d73e1134becdbd4bb338b526ab75d18e4017c0fc0e3c59b6753d8396da705cf9a31429c01c5278d9654b7e073236f5939c51caee4513f58303f749a7ce92333b772c27cecbadd3704e8fd7020c967166b1b145e5548bfcc4f2a6a27568770ccfa0ed90b19b9a7ebaf1a9d0451275b5fd48cac910507d6a459157c03089b5123cc65004b084dfcbef0070e1dd5642b36cbed9cecde5420b5d3ae0ec71d7185180131c8ce88920249f2e86226ca1c2a7f03d87178b75c&X-Goog-SignedHeaders=host&X-User=maker220616 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)')))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/sdk/lib/retry.py", line 131, in __call__
+    result = self._call_fn(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/sdk/internal/internal_api.py", line 2791, in upload_file
+    raise _e.with_traceback(sys.exc_info()[2])
+  File "/environment/miniconda3/lib/python3.11/site-packages/wandb/sdk/internal/internal_api.py", line 2760, in upload_file
+    response = self._upload_file_session.put(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/requests/sessions.py", line 649, in put
+    return self.request("PUT", url, data=data, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/requests/sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/requests/sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/environment/miniconda3/lib/python3.11/site-packages/requests/adapters.py", line 517, in send
+    raise SSLError(e, request=request)
+wandb.sdk.lib.retry.TransientError: None
+2025-05-21 10:07:27 ERROR upload_file exception https://storage.googleapis.com/wandb-production.appspot.com/maker220616-changchun-university/sweep_for_ex2/pk77xvbo/conda-environment.yaml?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=gorilla-files-url-signer-man%40wandb-production.iam.gserviceaccount.com%2F20250521%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20250521T100725Z&X-Goog-Expires=86399&X-Goog-Signature=6f75b897e09ad41d83d888239d659abcec4cbb14fecc49596e3b65361701e9657960d776cfdb651fc2af5b169521195d9dacedfd3de080e02e5ad204bfad46c0ce08a94c4ab943085993105dce4ad6a83b60319777ef6ad768502bd11e1acf0319c68a5e77ad3d881b4111bde6e0a238605eff6a609ee71716a38d4860f75791bdbb0cfde9c54aef634d545837ca19aa2e0d766578c78c2aaf2870165aeac9fda37b11f55729deca52aa99a7f80daf7d418a987046ddbef0c957539f16d8e4671191d24d455cd2b67c00dc827c0c78d9b54e550fe0095440a1b96d1e1d0d5f21a2b7501a5c18b4f1b4dbe7e4dba9f285ca314bcbfd22469eec364441a47e2676&X-Goog-SignedHeaders=host&X-User=maker220616: HTTPSConnectionPool(host='storage.googleapis.com', port=443): Max retries exceeded with url: /wandb-production.appspot.com/maker220616-changchun-university/sweep_for_ex2/pk77xvbo/conda-environment.yaml?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=gorilla-files-url-signer-man%40wandb-production.iam.gserviceaccount.com%2F20250521%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20250521T100725Z&X-Goog-Expires=86399&X-Goog-Signature=6f75b897e09ad41d83d888239d659abcec4cbb14fecc49596e3b65361701e9657960d776cfdb651fc2af5b169521195d9dacedfd3de080e02e5ad204bfad46c0ce08a94c4ab943085993105dce4ad6a83b60319777ef6ad768502bd11e1acf0319c68a5e77ad3d881b4111bde6e0a238605eff6a609ee71716a38d4860f75791bdbb0cfde9c54aef634d545837ca19aa2e0d766578c78c2aaf2870165aeac9fda37b11f55729deca52aa99a7f80daf7d418a987046ddbef0c957539f16d8e4671191d24d455cd2b67c00dc827c0c78d9b54e550fe0095440a1b96d1e1d0d5f21a2b7501a5c18b4f1b4dbe7e4dba9f285ca314bcbfd22469eec364441a47e2676&X-Goog-SignedHeaders=host&X-User=maker220616 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)')))
+2025-05-21 10:07:27 ERROR upload_file request headers: {'User-Agent': 'python-requests/2.31.0', 'Accept-Encoding': 'gzip, deflate, br, zstd', 'Accept': '*/*', 'Connection': 'keep-alive', 'Content-Length': '7099'}
+2025-05-21 10:07:27 ERROR upload_file response body: 
+2025-05-21 10:07:27 ERROR upload_file exception https://storage.googleapis.com/wandb-production.appspot.com/maker220616-changchun-university/sweep_for_ex2/pk77xvbo/wandb-summary.json?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=gorilla-files-url-signer-man%40wandb-production.iam.gserviceaccount.com%2F20250521%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20250521T100725Z&X-Goog-Expires=86399&X-Goog-Signature=04b750e71fd3212187ebede8d2055a2f3e21a684c51bd271c227746e2bc5368938f4bbbee977c06c8ae949a9bba4dabf5cb0f1417f376e835c18b6759ee4ee32a489a3e9dec5bbbf42814ea610253d60164eeb4336a0c2c5a071e3da9e510677a8a17b1e708a4725cab951c79c00f7390e986e1ee4f203dc651dd40ad47d76f809ca585e97e2e0932a896aef7cd0306d21a89e16906d605c4dcf29aa4072f6a49caa3c6d7545f0a5794534cfd8fb8109d7b4ceab3b8d5c41c5f4e2f1c2debaf6b3baba6c8c79247639d61c2c7c8208666ac34d405322953e94941634962ad1a3f7ac4493a82b367ee0208a625d7dc96285b7dfe636feba27d70c06bbf211ab09&X-Goog-SignedHeaders=host&X-User=maker220616: HTTPSConnectionPool(host='storage.googleapis.com', port=443): Max retries exceeded with url: /wandb-production.appspot.com/maker220616-changchun-university/sweep_for_ex2/pk77xvbo/wandb-summary.json?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=gorilla-files-url-signer-man%40wandb-production.iam.gserviceaccount.com%2F20250521%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20250521T100725Z&X-Goog-Expires=86399&X-Goog-Signature=04b750e71fd3212187ebede8d2055a2f3e21a684c51bd271c227746e2bc5368938f4bbbee977c06c8ae949a9bba4dabf5cb0f1417f376e835c18b6759ee4ee32a489a3e9dec5bbbf42814ea610253d60164eeb4336a0c2c5a071e3da9e510677a8a17b1e708a4725cab951c79c00f7390e986e1ee4f203dc651dd40ad47d76f809ca585e97e2e0932a896aef7cd0306d21a89e16906d605c4dcf29aa4072f6a49caa3c6d7545f0a5794534cfd8fb8109d7b4ceab3b8d5c41c5f4e2f1c2debaf6b3baba6c8c79247639d61c2c7c8208666ac34d405322953e94941634962ad1a3f7ac4493a82b367ee0208a625d7dc96285b7dfe636feba27d70c06bbf211ab09&X-Goog-SignedHeaders=host&X-User=maker220616 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)')))
+2025-05-21 10:07:27 ERROR upload_file request headers: {'User-Agent': 'python-requests/2.31.0', 'Accept-Encoding': 'gzip, deflate, br, zstd', 'Accept': '*/*', 'Connection': 'keep-alive', 'Content-Length': '351'}
+2025-05-21 10:07:27 ERROR upload_file response body: 
+2025-05-21 10:07:27 ERROR upload_file exception https://storage.googleapis.com/wandb-production.appspot.com/maker220616-changchun-university/sweep_for_ex2/pk77xvbo/config.yaml?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=gorilla-files-url-signer-man%40wandb-production.iam.gserviceaccount.com%2F20250521%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20250521T100725Z&X-Goog-Expires=86399&X-Goog-Signature=6aa89f0d8d58b93a12e0fe694b8016766e875ec6535b2d3ce209ec5b7084f4065792c00ba61d0f8db251bdf1b09058407d01b338a4a3aac71950a4f721d6510ecc6c7b220cbb1fe1688cd65111aa08a373cc69ca689142532faf08dc685bddda29886017b762cf5fc5d09085899ddbd83576040665c94585fe8ac1f86cbfacc561f24a1f5f732dee3f6a1a8dd6621fd7e17962a070160d8f5111c74b35518d56ff729705a1d6491be1dbab077b7d2cfab3d57e16b7236de2d3f2877b2fd5aec71a46dc648ff90cdf583adda603c050d401c6aa9bb2109b757148f4e27ef10522768a3172bec3e69822255564588407b5d9a2d5fae0239fef4ce26e3fd7c4500c&X-Goog-SignedHeaders=host&X-User=maker220616: HTTPSConnectionPool(host='storage.googleapis.com', port=443): Max retries exceeded with url: /wandb-production.appspot.com/maker220616-changchun-university/sweep_for_ex2/pk77xvbo/config.yaml?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=gorilla-files-url-signer-man%40wandb-production.iam.gserviceaccount.com%2F20250521%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20250521T100725Z&X-Goog-Expires=86399&X-Goog-Signature=6aa89f0d8d58b93a12e0fe694b8016766e875ec6535b2d3ce209ec5b7084f4065792c00ba61d0f8db251bdf1b09058407d01b338a4a3aac71950a4f721d6510ecc6c7b220cbb1fe1688cd65111aa08a373cc69ca689142532faf08dc685bddda29886017b762cf5fc5d09085899ddbd83576040665c94585fe8ac1f86cbfacc561f24a1f5f732dee3f6a1a8dd6621fd7e17962a070160d8f5111c74b35518d56ff729705a1d6491be1dbab077b7d2cfab3d57e16b7236de2d3f2877b2fd5aec71a46dc648ff90cdf583adda603c050d401c6aa9bb2109b757148f4e27ef10522768a3172bec3e69822255564588407b5d9a2d5fae0239fef4ce26e3fd7c4500c&X-Goog-SignedHeaders=host&X-User=maker220616 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)')))
+2025-05-21 10:07:27 ERROR upload_file request headers: {'User-Agent': 'python-requests/2.31.0', 'Accept-Encoding': 'gzip, deflate, br, zstd', 'Accept': '*/*', 'Connection': 'keep-alive', 'Content-Length': '909'}
+2025-05-21 10:07:27 ERROR upload_file response body: 
+2025-05-21 10:07:29 ERROR upload_file exception https://storage.googleapis.com/wandb-production.appspot.com/maker220616-changchun-university/sweep_for_ex2/pk77xvbo/conda-environment.yaml?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=gorilla-files-url-signer-man%40wandb-production.iam.gserviceaccount.com%2F20250521%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20250521T100725Z&X-Goog-Expires=86399&X-Goog-Signature=6f75b897e09ad41d83d888239d659abcec4cbb14fecc49596e3b65361701e9657960d776cfdb651fc2af5b169521195d9dacedfd3de080e02e5ad204bfad46c0ce08a94c4ab943085993105dce4ad6a83b60319777ef6ad768502bd11e1acf0319c68a5e77ad3d881b4111bde6e0a238605eff6a609ee71716a38d4860f75791bdbb0cfde9c54aef634d545837ca19aa2e0d766578c78c2aaf2870165aeac9fda37b11f55729deca52aa99a7f80daf7d418a987046ddbef0c957539f16d8e4671191d24d455cd2b67c00dc827c0c78d9b54e550fe0095440a1b96d1e1d0d5f21a2b7501a5c18b4f1b4dbe7e4dba9f285ca314bcbfd22469eec364441a47e2676&X-Goog-SignedHeaders=host&X-User=maker220616: HTTPSConnectionPool(host='storage.googleapis.com', port=443): Max retries exceeded with url: /wandb-production.appspot.com/maker220616-changchun-university/sweep_for_ex2/pk77xvbo/conda-environment.yaml?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=gorilla-files-url-signer-man%40wandb-production.iam.gserviceaccount.com%2F20250521%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20250521T100725Z&X-Goog-Expires=86399&X-Goog-Signature=6f75b897e09ad41d83d888239d659abcec4cbb14fecc49596e3b65361701e9657960d776cfdb651fc2af5b169521195d9dacedfd3de080e02e5ad204bfad46c0ce08a94c4ab943085993105dce4ad6a83b60319777ef6ad768502bd11e1acf0319c68a5e77ad3d881b4111bde6e0a238605eff6a609ee71716a38d4860f75791bdbb0cfde9c54aef634d545837ca19aa2e0d766578c78c2aaf2870165aeac9fda37b11f55729deca52aa99a7f80daf7d418a987046ddbef0c957539f16d8e4671191d24d455cd2b67c00dc827c0c78d9b54e550fe0095440a1b96d1e1d0d5f21a2b7501a5c18b4f1b4dbe7e4dba9f285ca314bcbfd22469eec364441a47e2676&X-Goog-SignedHeaders=host&X-User=maker220616 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)')))
+2025-05-21 10:07:29 ERROR upload_file request headers: {'User-Agent': 'python-requests/2.31.0', 'Accept-Encoding': 'gzip, deflate, br, zstd', 'Accept': '*/*', 'Connection': 'keep-alive', 'Content-Length': '7099'}
+2025-05-21 10:07:29 ERROR upload_file response body: 
+2025-05-21 10:07:29 ERROR upload_file exception https://storage.googleapis.com/wandb-production.appspot.com/maker220616-changchun-university/sweep_for_ex2/pk77xvbo/output.log?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=gorilla-files-url-signer-man%40wandb-production.iam.gserviceaccount.com%2F20250521%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20250521T100725Z&X-Goog-Expires=86399&X-Goog-Signature=9b2ed3b8c29614a63d0df07f23531ca341c7cf923787514b3b352ba0f3685f57cd124cfe16a9bfa91317f465893d114013cc6414cffe9c595f15a4f213ca961157517d19c11efdc863d68d73e1134becdbd4bb338b526ab75d18e4017c0fc0e3c59b6753d8396da705cf9a31429c01c5278d9654b7e073236f5939c51caee4513f58303f749a7ce92333b772c27cecbadd3704e8fd7020c967166b1b145e5548bfcc4f2a6a27568770ccfa0ed90b19b9a7ebaf1a9d0451275b5fd48cac910507d6a459157c03089b5123cc65004b084dfcbef0070e1dd5642b36cbed9cecde5420b5d3ae0ec71d7185180131c8ce88920249f2e86226ca1c2a7f03d87178b75c&X-Goog-SignedHeaders=host&X-User=maker220616: HTTPSConnectionPool(host='storage.googleapis.com', port=443): Max retries exceeded with url: /wandb-production.appspot.com/maker220616-changchun-university/sweep_for_ex2/pk77xvbo/output.log?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=gorilla-files-url-signer-man%40wandb-production.iam.gserviceaccount.com%2F20250521%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20250521T100725Z&X-Goog-Expires=86399&X-Goog-Signature=9b2ed3b8c29614a63d0df07f23531ca341c7cf923787514b3b352ba0f3685f57cd124cfe16a9bfa91317f465893d114013cc6414cffe9c595f15a4f213ca961157517d19c11efdc863d68d73e1134becdbd4bb338b526ab75d18e4017c0fc0e3c59b6753d8396da705cf9a31429c01c5278d9654b7e073236f5939c51caee4513f58303f749a7ce92333b772c27cecbadd3704e8fd7020c967166b1b145e5548bfcc4f2a6a27568770ccfa0ed90b19b9a7ebaf1a9d0451275b5fd48cac910507d6a459157c03089b5123cc65004b084dfcbef0070e1dd5642b36cbed9cecde5420b5d3ae0ec71d7185180131c8ce88920249f2e86226ca1c2a7f03d87178b75c&X-Goog-SignedHeaders=host&X-User=maker220616 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)')))
+2025-05-21 10:07:29 ERROR upload_file request headers: {'User-Agent': 'python-requests/2.31.0', 'Accept-Encoding': 'gzip, deflate, br, zstd', 'Accept': '*/*', 'Connection': 'keep-alive', 'Content-Length': '2165'}
+2025-05-21 10:07:29 ERROR upload_file response body: 
+2025-05-21 10:07:29 ERROR upload_file exception https://storage.googleapis.com/wandb-production.appspot.com/maker220616-changchun-university/sweep_for_ex2/pk77xvbo/config.yaml?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=gorilla-files-url-signer-man%40wandb-production.iam.gserviceaccount.com%2F20250521%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20250521T100725Z&X-Goog-Expires=86399&X-Goog-Signature=6aa89f0d8d58b93a12e0fe694b8016766e875ec6535b2d3ce209ec5b7084f4065792c00ba61d0f8db251bdf1b09058407d01b338a4a3aac71950a4f721d6510ecc6c7b220cbb1fe1688cd65111aa08a373cc69ca689142532faf08dc685bddda29886017b762cf5fc5d09085899ddbd83576040665c94585fe8ac1f86cbfacc561f24a1f5f732dee3f6a1a8dd6621fd7e17962a070160d8f5111c74b35518d56ff729705a1d6491be1dbab077b7d2cfab3d57e16b7236de2d3f2877b2fd5aec71a46dc648ff90cdf583adda603c050d401c6aa9bb2109b757148f4e27ef10522768a3172bec3e69822255564588407b5d9a2d5fae0239fef4ce26e3fd7c4500c&X-Goog-SignedHeaders=host&X-User=maker220616: HTTPSConnectionPool(host='storage.googleapis.com', port=443): Max retries exceeded with url: /wandb-production.appspot.com/maker220616-changchun-university/sweep_for_ex2/pk77xvbo/config.yaml?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=gorilla-files-url-signer-man%40wandb-production.iam.gserviceaccount.com%2F20250521%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20250521T100725Z&X-Goog-Expires=86399&X-Goog-Signature=6aa89f0d8d58b93a12e0fe694b8016766e875ec6535b2d3ce209ec5b7084f4065792c00ba61d0f8db251bdf1b09058407d01b338a4a3aac71950a4f721d6510ecc6c7b220cbb1fe1688cd65111aa08a373cc69ca689142532faf08dc685bddda29886017b762cf5fc5d09085899ddbd83576040665c94585fe8ac1f86cbfacc561f24a1f5f732dee3f6a1a8dd6621fd7e17962a070160d8f5111c74b35518d56ff729705a1d6491be1dbab077b7d2cfab3d57e16b7236de2d3f2877b2fd5aec71a46dc648ff90cdf583adda603c050d401c6aa9bb2109b757148f4e27ef10522768a3172bec3e69822255564588407b5d9a2d5fae0239fef4ce26e3fd7c4500c&X-Goog-SignedHeaders=host&X-User=maker220616 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)')))
+2025-05-21 10:07:29 ERROR upload_file request headers: {'User-Agent': 'python-requests/2.31.0', 'Accept-Encoding': 'gzip, deflate, br, zstd', 'Accept': '*/*', 'Connection': 'keep-alive', 'Content-Length': '909'}
+2025-05-21 10:07:29 ERROR upload_file response body: 
+2025-05-21 10:07:30 ERROR upload_file exception https://storage.googleapis.com/wandb-production.appspot.com/maker220616-changchun-university/sweep_for_ex2/pk77xvbo/wandb-summary.json?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=gorilla-files-url-signer-man%40wandb-production.iam.gserviceaccount.com%2F20250521%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20250521T100725Z&X-Goog-Expires=86399&X-Goog-Signature=04b750e71fd3212187ebede8d2055a2f3e21a684c51bd271c227746e2bc5368938f4bbbee977c06c8ae949a9bba4dabf5cb0f1417f376e835c18b6759ee4ee32a489a3e9dec5bbbf42814ea610253d60164eeb4336a0c2c5a071e3da9e510677a8a17b1e708a4725cab951c79c00f7390e986e1ee4f203dc651dd40ad47d76f809ca585e97e2e0932a896aef7cd0306d21a89e16906d605c4dcf29aa4072f6a49caa3c6d7545f0a5794534cfd8fb8109d7b4ceab3b8d5c41c5f4e2f1c2debaf6b3baba6c8c79247639d61c2c7c8208666ac34d405322953e94941634962ad1a3f7ac4493a82b367ee0208a625d7dc96285b7dfe636feba27d70c06bbf211ab09&X-Goog-SignedHeaders=host&X-User=maker220616: HTTPSConnectionPool(host='storage.googleapis.com', port=443): Max retries exceeded with url: /wandb-production.appspot.com/maker220616-changchun-university/sweep_for_ex2/pk77xvbo/wandb-summary.json?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=gorilla-files-url-signer-man%40wandb-production.iam.gserviceaccount.com%2F20250521%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20250521T100725Z&X-Goog-Expires=86399&X-Goog-Signature=04b750e71fd3212187ebede8d2055a2f3e21a684c51bd271c227746e2bc5368938f4bbbee977c06c8ae949a9bba4dabf5cb0f1417f376e835c18b6759ee4ee32a489a3e9dec5bbbf42814ea610253d60164eeb4336a0c2c5a071e3da9e510677a8a17b1e708a4725cab951c79c00f7390e986e1ee4f203dc651dd40ad47d76f809ca585e97e2e0932a896aef7cd0306d21a89e16906d605c4dcf29aa4072f6a49caa3c6d7545f0a5794534cfd8fb8109d7b4ceab3b8d5c41c5f4e2f1c2debaf6b3baba6c8c79247639d61c2c7c8208666ac34d405322953e94941634962ad1a3f7ac4493a82b367ee0208a625d7dc96285b7dfe636feba27d70c06bbf211ab09&X-Goog-SignedHeaders=host&X-User=maker220616 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)')))
+2025-05-21 10:07:30 ERROR upload_file request headers: {'User-Agent': 'python-requests/2.31.0', 'Accept-Encoding': 'gzip, deflate, br, zstd', 'Accept': '*/*', 'Connection': 'keep-alive', 'Content-Length': '351'}
+2025-05-21 10:07:30 ERROR upload_file response body: 
+2025-05-21 10:07:31 ERROR upload_file exception https://storage.googleapis.com/wandb-production.appspot.com/maker220616-changchun-university/sweep_for_ex2/pk77xvbo/wandb-metadata.json?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=gorilla-files-url-signer-man%40wandb-production.iam.gserviceaccount.com%2F20250521%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20250521T100722Z&X-Goog-Expires=86399&X-Goog-Signature=52c187e6e7a731d3e1231a83c7ed0b3ec6e80b703e0f4f18e46df0f626a5b4c25c4936abd27326608619935cc10331feeb36fded136d3bff6a8d002f9701ea6355d1136c504b1869522024257ba45d8b49d757d34ff6f948228cdacc8827d3e682c14831a253310360977b702f384901c8549b961956cab4d4e1ced74d4f889066efc5e34b1b6237266798070e9da477f2eb1236f9cf7d3c6956e7cbbce12f6a5a4ac0255718241773f5bc51bdefe56258aa004e904713a0c3c2071dfb731cb01587a3242d3796fec2028165db1a7b124618c7c9d899c22d50d775efaf4ec1391f2df74677d51d92b560eb0bf23a24427d413f64bb5e028d80c323eb91203574&X-Goog-SignedHeaders=host&X-User=maker220616: HTTPSConnectionPool(host='storage.googleapis.com', port=443): Max retries exceeded with url: /wandb-production.appspot.com/maker220616-changchun-university/sweep_for_ex2/pk77xvbo/wandb-metadata.json?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=gorilla-files-url-signer-man%40wandb-production.iam.gserviceaccount.com%2F20250521%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20250521T100722Z&X-Goog-Expires=86399&X-Goog-Signature=52c187e6e7a731d3e1231a83c7ed0b3ec6e80b703e0f4f18e46df0f626a5b4c25c4936abd27326608619935cc10331feeb36fded136d3bff6a8d002f9701ea6355d1136c504b1869522024257ba45d8b49d757d34ff6f948228cdacc8827d3e682c14831a253310360977b702f384901c8549b961956cab4d4e1ced74d4f889066efc5e34b1b6237266798070e9da477f2eb1236f9cf7d3c6956e7cbbce12f6a5a4ac0255718241773f5bc51bdefe56258aa004e904713a0c3c2071dfb731cb01587a3242d3796fec2028165db1a7b124618c7c9d899c22d50d775efaf4ec1391f2df74677d51d92b560eb0bf23a24427d413f64bb5e028d80c323eb91203574&X-Goog-SignedHeaders=host&X-User=maker220616 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)')))
+2025-05-21 10:07:31 ERROR upload_file request headers: {'User-Agent': 'python-requests/2.31.0', 'Accept-Encoding': 'gzip, deflate, br, zstd', 'Accept': '*/*', 'Connection': 'keep-alive', 'Content-Length': '3040'}
+2025-05-21 10:07:31 ERROR upload_file response body: 
+2025-05-21 10:07:34 ERROR upload_file exception https://storage.googleapis.com/wandb-production.appspot.com/maker220616-changchun-university/sweep_for_ex2/pk77xvbo/config.yaml?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=gorilla-files-url-signer-man%40wandb-production.iam.gserviceaccount.com%2F20250521%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20250521T100725Z&X-Goog-Expires=86399&X-Goog-Signature=6aa89f0d8d58b93a12e0fe694b8016766e875ec6535b2d3ce209ec5b7084f4065792c00ba61d0f8db251bdf1b09058407d01b338a4a3aac71950a4f721d6510ecc6c7b220cbb1fe1688cd65111aa08a373cc69ca689142532faf08dc685bddda29886017b762cf5fc5d09085899ddbd83576040665c94585fe8ac1f86cbfacc561f24a1f5f732dee3f6a1a8dd6621fd7e17962a070160d8f5111c74b35518d56ff729705a1d6491be1dbab077b7d2cfab3d57e16b7236de2d3f2877b2fd5aec71a46dc648ff90cdf583adda603c050d401c6aa9bb2109b757148f4e27ef10522768a3172bec3e69822255564588407b5d9a2d5fae0239fef4ce26e3fd7c4500c&X-Goog-SignedHeaders=host&X-User=maker220616: HTTPSConnectionPool(host='storage.googleapis.com', port=443): Max retries exceeded with url: /wandb-production.appspot.com/maker220616-changchun-university/sweep_for_ex2/pk77xvbo/config.yaml?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=gorilla-files-url-signer-man%40wandb-production.iam.gserviceaccount.com%2F20250521%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20250521T100725Z&X-Goog-Expires=86399&X-Goog-Signature=6aa89f0d8d58b93a12e0fe694b8016766e875ec6535b2d3ce209ec5b7084f4065792c00ba61d0f8db251bdf1b09058407d01b338a4a3aac71950a4f721d6510ecc6c7b220cbb1fe1688cd65111aa08a373cc69ca689142532faf08dc685bddda29886017b762cf5fc5d09085899ddbd83576040665c94585fe8ac1f86cbfacc561f24a1f5f732dee3f6a1a8dd6621fd7e17962a070160d8f5111c74b35518d56ff729705a1d6491be1dbab077b7d2cfab3d57e16b7236de2d3f2877b2fd5aec71a46dc648ff90cdf583adda603c050d401c6aa9bb2109b757148f4e27ef10522768a3172bec3e69822255564588407b5d9a2d5fae0239fef4ce26e3fd7c4500c&X-Goog-SignedHeaders=host&X-User=maker220616 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)')))
+2025-05-21 10:07:34 ERROR upload_file request headers: {'User-Agent': 'python-requests/2.31.0', 'Accept-Encoding': 'gzip, deflate, br, zstd', 'Accept': '*/*', 'Connection': 'keep-alive', 'Content-Length': '909'}
+2025-05-21 10:07:34 ERROR upload_file response body: 
+2025-05-21 10:07:34 ERROR upload_file exception https://storage.googleapis.com/wandb-production.appspot.com/maker220616-changchun-university/sweep_for_ex2/pk77xvbo/conda-environment.yaml?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=gorilla-files-url-signer-man%40wandb-production.iam.gserviceaccount.com%2F20250521%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20250521T100725Z&X-Goog-Expires=86399&X-Goog-Signature=6f75b897e09ad41d83d888239d659abcec4cbb14fecc49596e3b65361701e9657960d776cfdb651fc2af5b169521195d9dacedfd3de080e02e5ad204bfad46c0ce08a94c4ab943085993105dce4ad6a83b60319777ef6ad768502bd11e1acf0319c68a5e77ad3d881b4111bde6e0a238605eff6a609ee71716a38d4860f75791bdbb0cfde9c54aef634d545837ca19aa2e0d766578c78c2aaf2870165aeac9fda37b11f55729deca52aa99a7f80daf7d418a987046ddbef0c957539f16d8e4671191d24d455cd2b67c00dc827c0c78d9b54e550fe0095440a1b96d1e1d0d5f21a2b7501a5c18b4f1b4dbe7e4dba9f285ca314bcbfd22469eec364441a47e2676&X-Goog-SignedHeaders=host&X-User=maker220616: HTTPSConnectionPool(host='storage.googleapis.com', port=443): Max retries exceeded with url: /wandb-production.appspot.com/maker220616-changchun-university/sweep_for_ex2/pk77xvbo/conda-environment.yaml?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=gorilla-files-url-signer-man%40wandb-production.iam.gserviceaccount.com%2F20250521%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20250521T100725Z&X-Goog-Expires=86399&X-Goog-Signature=6f75b897e09ad41d83d888239d659abcec4cbb14fecc49596e3b65361701e9657960d776cfdb651fc2af5b169521195d9dacedfd3de080e02e5ad204bfad46c0ce08a94c4ab943085993105dce4ad6a83b60319777ef6ad768502bd11e1acf0319c68a5e77ad3d881b4111bde6e0a238605eff6a609ee71716a38d4860f75791bdbb0cfde9c54aef634d545837ca19aa2e0d766578c78c2aaf2870165aeac9fda37b11f55729deca52aa99a7f80daf7d418a987046ddbef0c957539f16d8e4671191d24d455cd2b67c00dc827c0c78d9b54e550fe0095440a1b96d1e1d0d5f21a2b7501a5c18b4f1b4dbe7e4dba9f285ca314bcbfd22469eec364441a47e2676&X-Goog-SignedHeaders=host&X-User=maker220616 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)')))
+2025-05-21 10:07:34 ERROR upload_file request headers: {'User-Agent': 'python-requests/2.31.0', 'Accept-Encoding': 'gzip, deflate, br, zstd', 'Accept': '*/*', 'Connection': 'keep-alive', 'Content-Length': '7099'}
+2025-05-21 10:07:34 ERROR upload_file response body: 
+2025-05-21 10:07:34 ERROR upload_file exception https://storage.googleapis.com/wandb-production.appspot.com/maker220616-changchun-university/sweep_for_ex2/pk77xvbo/output.log?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=gorilla-files-url-signer-man%40wandb-production.iam.gserviceaccount.com%2F20250521%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20250521T100725Z&X-Goog-Expires=86399&X-Goog-Signature=9b2ed3b8c29614a63d0df07f23531ca341c7cf923787514b3b352ba0f3685f57cd124cfe16a9bfa91317f465893d114013cc6414cffe9c595f15a4f213ca961157517d19c11efdc863d68d73e1134becdbd4bb338b526ab75d18e4017c0fc0e3c59b6753d8396da705cf9a31429c01c5278d9654b7e073236f5939c51caee4513f58303f749a7ce92333b772c27cecbadd3704e8fd7020c967166b1b145e5548bfcc4f2a6a27568770ccfa0ed90b19b9a7ebaf1a9d0451275b5fd48cac910507d6a459157c03089b5123cc65004b084dfcbef0070e1dd5642b36cbed9cecde5420b5d3ae0ec71d7185180131c8ce88920249f2e86226ca1c2a7f03d87178b75c&X-Goog-SignedHeaders=host&X-User=maker220616: HTTPSConnectionPool(host='storage.googleapis.com', port=443): Max retries exceeded with url: /wandb-production.appspot.com/maker220616-changchun-university/sweep_for_ex2/pk77xvbo/output.log?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=gorilla-files-url-signer-man%40wandb-production.iam.gserviceaccount.com%2F20250521%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20250521T100725Z&X-Goog-Expires=86399&X-Goog-Signature=9b2ed3b8c29614a63d0df07f23531ca341c7cf923787514b3b352ba0f3685f57cd124cfe16a9bfa91317f465893d114013cc6414cffe9c595f15a4f213ca961157517d19c11efdc863d68d73e1134becdbd4bb338b526ab75d18e4017c0fc0e3c59b6753d8396da705cf9a31429c01c5278d9654b7e073236f5939c51caee4513f58303f749a7ce92333b772c27cecbadd3704e8fd7020c967166b1b145e5548bfcc4f2a6a27568770ccfa0ed90b19b9a7ebaf1a9d0451275b5fd48cac910507d6a459157c03089b5123cc65004b084dfcbef0070e1dd5642b36cbed9cecde5420b5d3ae0ec71d7185180131c8ce88920249f2e86226ca1c2a7f03d87178b75c&X-Goog-SignedHeaders=host&X-User=maker220616 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)')))
+2025-05-21 10:07:34 ERROR upload_file request headers: {'User-Agent': 'python-requests/2.31.0', 'Accept-Encoding': 'gzip, deflate, br, zstd', 'Accept': '*/*', 'Connection': 'keep-alive', 'Content-Length': '2165'}
+2025-05-21 10:07:34 ERROR upload_file response body: 
+2025-05-21 10:07:35 INFO Uploaded file /home/featurize/work/UI_PRMD/ex2/wandb/offline-run-20250521_085023-pk77xvbo/files/wandb-summary.json
+2025-05-21 10:07:40 INFO Uploaded file /tmp/tmpwxkva98swandb/kg0p9rga-wandb-metadata.json
+2025-05-21 10:07:43 ERROR upload_file exception https://storage.googleapis.com/wandb-production.appspot.com/maker220616-changchun-university/sweep_for_ex2/pk77xvbo/output.log?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=gorilla-files-url-signer-man%40wandb-production.iam.gserviceaccount.com%2F20250521%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20250521T100725Z&X-Goog-Expires=86399&X-Goog-Signature=9b2ed3b8c29614a63d0df07f23531ca341c7cf923787514b3b352ba0f3685f57cd124cfe16a9bfa91317f465893d114013cc6414cffe9c595f15a4f213ca961157517d19c11efdc863d68d73e1134becdbd4bb338b526ab75d18e4017c0fc0e3c59b6753d8396da705cf9a31429c01c5278d9654b7e073236f5939c51caee4513f58303f749a7ce92333b772c27cecbadd3704e8fd7020c967166b1b145e5548bfcc4f2a6a27568770ccfa0ed90b19b9a7ebaf1a9d0451275b5fd48cac910507d6a459157c03089b5123cc65004b084dfcbef0070e1dd5642b36cbed9cecde5420b5d3ae0ec71d7185180131c8ce88920249f2e86226ca1c2a7f03d87178b75c&X-Goog-SignedHeaders=host&X-User=maker220616: HTTPSConnectionPool(host='storage.googleapis.com', port=443): Max retries exceeded with url: /wandb-production.appspot.com/maker220616-changchun-university/sweep_for_ex2/pk77xvbo/output.log?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=gorilla-files-url-signer-man%40wandb-production.iam.gserviceaccount.com%2F20250521%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20250521T100725Z&X-Goog-Expires=86399&X-Goog-Signature=9b2ed3b8c29614a63d0df07f23531ca341c7cf923787514b3b352ba0f3685f57cd124cfe16a9bfa91317f465893d114013cc6414cffe9c595f15a4f213ca961157517d19c11efdc863d68d73e1134becdbd4bb338b526ab75d18e4017c0fc0e3c59b6753d8396da705cf9a31429c01c5278d9654b7e073236f5939c51caee4513f58303f749a7ce92333b772c27cecbadd3704e8fd7020c967166b1b145e5548bfcc4f2a6a27568770ccfa0ed90b19b9a7ebaf1a9d0451275b5fd48cac910507d6a459157c03089b5123cc65004b084dfcbef0070e1dd5642b36cbed9cecde5420b5d3ae0ec71d7185180131c8ce88920249f2e86226ca1c2a7f03d87178b75c&X-Goog-SignedHeaders=host&X-User=maker220616 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)')))
+2025-05-21 10:07:43 ERROR upload_file request headers: {'User-Agent': 'python-requests/2.31.0', 'Accept-Encoding': 'gzip, deflate, br, zstd', 'Accept': '*/*', 'Connection': 'keep-alive', 'Content-Length': '2165'}
+2025-05-21 10:07:43 ERROR upload_file response body: 
+2025-05-21 10:07:43 INFO Uploaded file /home/featurize/work/UI_PRMD/ex2/wandb/offline-run-20250521_085023-pk77xvbo/files/config.yaml
+2025-05-21 10:07:43 ERROR upload_file exception https://storage.googleapis.com/wandb-production.appspot.com/maker220616-changchun-university/sweep_for_ex2/pk77xvbo/conda-environment.yaml?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=gorilla-files-url-signer-man%40wandb-production.iam.gserviceaccount.com%2F20250521%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20250521T100725Z&X-Goog-Expires=86399&X-Goog-Signature=6f75b897e09ad41d83d888239d659abcec4cbb14fecc49596e3b65361701e9657960d776cfdb651fc2af5b169521195d9dacedfd3de080e02e5ad204bfad46c0ce08a94c4ab943085993105dce4ad6a83b60319777ef6ad768502bd11e1acf0319c68a5e77ad3d881b4111bde6e0a238605eff6a609ee71716a38d4860f75791bdbb0cfde9c54aef634d545837ca19aa2e0d766578c78c2aaf2870165aeac9fda37b11f55729deca52aa99a7f80daf7d418a987046ddbef0c957539f16d8e4671191d24d455cd2b67c00dc827c0c78d9b54e550fe0095440a1b96d1e1d0d5f21a2b7501a5c18b4f1b4dbe7e4dba9f285ca314bcbfd22469eec364441a47e2676&X-Goog-SignedHeaders=host&X-User=maker220616: HTTPSConnectionPool(host='storage.googleapis.com', port=443): Max retries exceeded with url: /wandb-production.appspot.com/maker220616-changchun-university/sweep_for_ex2/pk77xvbo/conda-environment.yaml?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=gorilla-files-url-signer-man%40wandb-production.iam.gserviceaccount.com%2F20250521%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20250521T100725Z&X-Goog-Expires=86399&X-Goog-Signature=6f75b897e09ad41d83d888239d659abcec4cbb14fecc49596e3b65361701e9657960d776cfdb651fc2af5b169521195d9dacedfd3de080e02e5ad204bfad46c0ce08a94c4ab943085993105dce4ad6a83b60319777ef6ad768502bd11e1acf0319c68a5e77ad3d881b4111bde6e0a238605eff6a609ee71716a38d4860f75791bdbb0cfde9c54aef634d545837ca19aa2e0d766578c78c2aaf2870165aeac9fda37b11f55729deca52aa99a7f80daf7d418a987046ddbef0c957539f16d8e4671191d24d455cd2b67c00dc827c0c78d9b54e550fe0095440a1b96d1e1d0d5f21a2b7501a5c18b4f1b4dbe7e4dba9f285ca314bcbfd22469eec364441a47e2676&X-Goog-SignedHeaders=host&X-User=maker220616 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)')))
+2025-05-21 10:07:43 ERROR upload_file request headers: {'User-Agent': 'python-requests/2.31.0', 'Accept-Encoding': 'gzip, deflate, br, zstd', 'Accept': '*/*', 'Connection': 'keep-alive', 'Content-Length': '7099'}
+2025-05-21 10:07:43 ERROR upload_file response body: 
+2025-05-21 10:08:00 ERROR upload_file exception https://storage.googleapis.com/wandb-production.appspot.com/maker220616-changchun-university/sweep_for_ex2/pk77xvbo/output.log?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=gorilla-files-url-signer-man%40wandb-production.iam.gserviceaccount.com%2F20250521%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20250521T100725Z&X-Goog-Expires=86399&X-Goog-Signature=9b2ed3b8c29614a63d0df07f23531ca341c7cf923787514b3b352ba0f3685f57cd124cfe16a9bfa91317f465893d114013cc6414cffe9c595f15a4f213ca961157517d19c11efdc863d68d73e1134becdbd4bb338b526ab75d18e4017c0fc0e3c59b6753d8396da705cf9a31429c01c5278d9654b7e073236f5939c51caee4513f58303f749a7ce92333b772c27cecbadd3704e8fd7020c967166b1b145e5548bfcc4f2a6a27568770ccfa0ed90b19b9a7ebaf1a9d0451275b5fd48cac910507d6a459157c03089b5123cc65004b084dfcbef0070e1dd5642b36cbed9cecde5420b5d3ae0ec71d7185180131c8ce88920249f2e86226ca1c2a7f03d87178b75c&X-Goog-SignedHeaders=host&X-User=maker220616: HTTPSConnectionPool(host='storage.googleapis.com', port=443): Max retries exceeded with url: /wandb-production.appspot.com/maker220616-changchun-university/sweep_for_ex2/pk77xvbo/output.log?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=gorilla-files-url-signer-man%40wandb-production.iam.gserviceaccount.com%2F20250521%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20250521T100725Z&X-Goog-Expires=86399&X-Goog-Signature=9b2ed3b8c29614a63d0df07f23531ca341c7cf923787514b3b352ba0f3685f57cd124cfe16a9bfa91317f465893d114013cc6414cffe9c595f15a4f213ca961157517d19c11efdc863d68d73e1134becdbd4bb338b526ab75d18e4017c0fc0e3c59b6753d8396da705cf9a31429c01c5278d9654b7e073236f5939c51caee4513f58303f749a7ce92333b772c27cecbadd3704e8fd7020c967166b1b145e5548bfcc4f2a6a27568770ccfa0ed90b19b9a7ebaf1a9d0451275b5fd48cac910507d6a459157c03089b5123cc65004b084dfcbef0070e1dd5642b36cbed9cecde5420b5d3ae0ec71d7185180131c8ce88920249f2e86226ca1c2a7f03d87178b75c&X-Goog-SignedHeaders=host&X-User=maker220616 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)')))
+2025-05-21 10:08:00 ERROR upload_file request headers: {'User-Agent': 'python-requests/2.31.0', 'Accept-Encoding': 'gzip, deflate, br, zstd', 'Accept': '*/*', 'Connection': 'keep-alive', 'Content-Length': '2165'}
+2025-05-21 10:08:00 ERROR upload_file response body: 
+2025-05-21 10:08:00 ERROR upload_file exception https://storage.googleapis.com/wandb-production.appspot.com/maker220616-changchun-university/sweep_for_ex2/pk77xvbo/conda-environment.yaml?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=gorilla-files-url-signer-man%40wandb-production.iam.gserviceaccount.com%2F20250521%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20250521T100725Z&X-Goog-Expires=86399&X-Goog-Signature=6f75b897e09ad41d83d888239d659abcec4cbb14fecc49596e3b65361701e9657960d776cfdb651fc2af5b169521195d9dacedfd3de080e02e5ad204bfad46c0ce08a94c4ab943085993105dce4ad6a83b60319777ef6ad768502bd11e1acf0319c68a5e77ad3d881b4111bde6e0a238605eff6a609ee71716a38d4860f75791bdbb0cfde9c54aef634d545837ca19aa2e0d766578c78c2aaf2870165aeac9fda37b11f55729deca52aa99a7f80daf7d418a987046ddbef0c957539f16d8e4671191d24d455cd2b67c00dc827c0c78d9b54e550fe0095440a1b96d1e1d0d5f21a2b7501a5c18b4f1b4dbe7e4dba9f285ca314bcbfd22469eec364441a47e2676&X-Goog-SignedHeaders=host&X-User=maker220616: HTTPSConnectionPool(host='storage.googleapis.com', port=443): Max retries exceeded with url: /wandb-production.appspot.com/maker220616-changchun-university/sweep_for_ex2/pk77xvbo/conda-environment.yaml?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=gorilla-files-url-signer-man%40wandb-production.iam.gserviceaccount.com%2F20250521%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20250521T100725Z&X-Goog-Expires=86399&X-Goog-Signature=6f75b897e09ad41d83d888239d659abcec4cbb14fecc49596e3b65361701e9657960d776cfdb651fc2af5b169521195d9dacedfd3de080e02e5ad204bfad46c0ce08a94c4ab943085993105dce4ad6a83b60319777ef6ad768502bd11e1acf0319c68a5e77ad3d881b4111bde6e0a238605eff6a609ee71716a38d4860f75791bdbb0cfde9c54aef634d545837ca19aa2e0d766578c78c2aaf2870165aeac9fda37b11f55729deca52aa99a7f80daf7d418a987046ddbef0c957539f16d8e4671191d24d455cd2b67c00dc827c0c78d9b54e550fe0095440a1b96d1e1d0d5f21a2b7501a5c18b4f1b4dbe7e4dba9f285ca314bcbfd22469eec364441a47e2676&X-Goog-SignedHeaders=host&X-User=maker220616 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)')))
+2025-05-21 10:08:00 ERROR upload_file request headers: {'User-Agent': 'python-requests/2.31.0', 'Accept-Encoding': 'gzip, deflate, br, zstd', 'Accept': '*/*', 'Connection': 'keep-alive', 'Content-Length': '7099'}
+2025-05-21 10:08:00 ERROR upload_file response body: 
+2025-05-21 10:08:38 ERROR upload_file exception https://storage.googleapis.com/wandb-production.appspot.com/maker220616-changchun-university/sweep_for_ex2/pk77xvbo/output.log?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=gorilla-files-url-signer-man%40wandb-production.iam.gserviceaccount.com%2F20250521%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20250521T100725Z&X-Goog-Expires=86399&X-Goog-Signature=9b2ed3b8c29614a63d0df07f23531ca341c7cf923787514b3b352ba0f3685f57cd124cfe16a9bfa91317f465893d114013cc6414cffe9c595f15a4f213ca961157517d19c11efdc863d68d73e1134becdbd4bb338b526ab75d18e4017c0fc0e3c59b6753d8396da705cf9a31429c01c5278d9654b7e073236f5939c51caee4513f58303f749a7ce92333b772c27cecbadd3704e8fd7020c967166b1b145e5548bfcc4f2a6a27568770ccfa0ed90b19b9a7ebaf1a9d0451275b5fd48cac910507d6a459157c03089b5123cc65004b084dfcbef0070e1dd5642b36cbed9cecde5420b5d3ae0ec71d7185180131c8ce88920249f2e86226ca1c2a7f03d87178b75c&X-Goog-SignedHeaders=host&X-User=maker220616: HTTPSConnectionPool(host='storage.googleapis.com', port=443): Max retries exceeded with url: /wandb-production.appspot.com/maker220616-changchun-university/sweep_for_ex2/pk77xvbo/output.log?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=gorilla-files-url-signer-man%40wandb-production.iam.gserviceaccount.com%2F20250521%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20250521T100725Z&X-Goog-Expires=86399&X-Goog-Signature=9b2ed3b8c29614a63d0df07f23531ca341c7cf923787514b3b352ba0f3685f57cd124cfe16a9bfa91317f465893d114013cc6414cffe9c595f15a4f213ca961157517d19c11efdc863d68d73e1134becdbd4bb338b526ab75d18e4017c0fc0e3c59b6753d8396da705cf9a31429c01c5278d9654b7e073236f5939c51caee4513f58303f749a7ce92333b772c27cecbadd3704e8fd7020c967166b1b145e5548bfcc4f2a6a27568770ccfa0ed90b19b9a7ebaf1a9d0451275b5fd48cac910507d6a459157c03089b5123cc65004b084dfcbef0070e1dd5642b36cbed9cecde5420b5d3ae0ec71d7185180131c8ce88920249f2e86226ca1c2a7f03d87178b75c&X-Goog-SignedHeaders=host&X-User=maker220616 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)')))
+2025-05-21 10:08:38 ERROR upload_file request headers: {'User-Agent': 'python-requests/2.31.0', 'Accept-Encoding': 'gzip, deflate, br, zstd', 'Accept': '*/*', 'Connection': 'keep-alive', 'Content-Length': '2165'}
+2025-05-21 10:08:38 ERROR upload_file response body: 
+2025-05-21 10:08:40 ERROR upload_file exception https://storage.googleapis.com/wandb-production.appspot.com/maker220616-changchun-university/sweep_for_ex2/pk77xvbo/conda-environment.yaml?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=gorilla-files-url-signer-man%40wandb-production.iam.gserviceaccount.com%2F20250521%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20250521T100725Z&X-Goog-Expires=86399&X-Goog-Signature=6f75b897e09ad41d83d888239d659abcec4cbb14fecc49596e3b65361701e9657960d776cfdb651fc2af5b169521195d9dacedfd3de080e02e5ad204bfad46c0ce08a94c4ab943085993105dce4ad6a83b60319777ef6ad768502bd11e1acf0319c68a5e77ad3d881b4111bde6e0a238605eff6a609ee71716a38d4860f75791bdbb0cfde9c54aef634d545837ca19aa2e0d766578c78c2aaf2870165aeac9fda37b11f55729deca52aa99a7f80daf7d418a987046ddbef0c957539f16d8e4671191d24d455cd2b67c00dc827c0c78d9b54e550fe0095440a1b96d1e1d0d5f21a2b7501a5c18b4f1b4dbe7e4dba9f285ca314bcbfd22469eec364441a47e2676&X-Goog-SignedHeaders=host&X-User=maker220616: HTTPSConnectionPool(host='storage.googleapis.com', port=443): Max retries exceeded with url: /wandb-production.appspot.com/maker220616-changchun-university/sweep_for_ex2/pk77xvbo/conda-environment.yaml?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=gorilla-files-url-signer-man%40wandb-production.iam.gserviceaccount.com%2F20250521%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20250521T100725Z&X-Goog-Expires=86399&X-Goog-Signature=6f75b897e09ad41d83d888239d659abcec4cbb14fecc49596e3b65361701e9657960d776cfdb651fc2af5b169521195d9dacedfd3de080e02e5ad204bfad46c0ce08a94c4ab943085993105dce4ad6a83b60319777ef6ad768502bd11e1acf0319c68a5e77ad3d881b4111bde6e0a238605eff6a609ee71716a38d4860f75791bdbb0cfde9c54aef634d545837ca19aa2e0d766578c78c2aaf2870165aeac9fda37b11f55729deca52aa99a7f80daf7d418a987046ddbef0c957539f16d8e4671191d24d455cd2b67c00dc827c0c78d9b54e550fe0095440a1b96d1e1d0d5f21a2b7501a5c18b4f1b4dbe7e4dba9f285ca314bcbfd22469eec364441a47e2676&X-Goog-SignedHeaders=host&X-User=maker220616 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)')))
+2025-05-21 10:08:40 ERROR upload_file request headers: {'User-Agent': 'python-requests/2.31.0', 'Accept-Encoding': 'gzip, deflate, br, zstd', 'Accept': '*/*', 'Connection': 'keep-alive', 'Content-Length': '7099'}
+2025-05-21 10:08:40 ERROR upload_file response body: 

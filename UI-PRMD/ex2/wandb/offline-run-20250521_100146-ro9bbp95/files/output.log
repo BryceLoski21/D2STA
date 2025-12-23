@@ -1,0 +1,41 @@
+Current configuration:
+  T_0: 10
+  T_mult: 1
+  batch_size: 8
+  early_stop_delta: 0.00712790696687383
+  early_stop_patience: 14
+  epochs: 200
+  grad_clip: 0.33196460669916317
+  optimizer: adam
+  scheduler_type: cosine
+  step_gamma: 0.8760682172936576
+  step_size: 3
+Random seed: 7229
+Using CosineAnnealingWarmRestarts with T_0=10, T_mult=1
+Using EarlyStopper with patience=14, min_delta=0.00712790696687383
+Training for 200 epochs
+Epoch [1/200], Train Loss: 18.3059, Validation Loss: 0.5266, Val MAD: 0.6985
+Epoch [2/200], Train Loss: 2.9490, Validation Loss: 2.8035, Val MAD: 1.6656
+Epoch [3/200], Train Loss: 0.4840, Validation Loss: 0.7031, Val MAD: 0.8418
+Epoch [4/200], Train Loss: 0.1023, Validation Loss: 0.7076, Val MAD: 0.8498
+Epoch [5/200], Train Loss: 0.0773, Validation Loss: 0.1072, Val MAD: 0.2819
+Epoch [6/200], Train Loss: 0.0445, Validation Loss: 0.0172, Val MAD: 0.1252
+Epoch [7/200], Train Loss: 0.0486, Validation Loss: 0.0024, Val MAD: 0.0388
+Epoch [8/200], Train Loss: 0.0230, Validation Loss: 0.0141, Val MAD: 0.1177
+Epoch [9/200], Train Loss: 0.0276, Validation Loss: 0.0454, Val MAD: 0.1834
+Epoch [10/200], Train Loss: 0.0352, Validation Loss: 0.0139, Val MAD: 0.0944
+Epoch [11/200], Train Loss: 0.0866, Validation Loss: 0.2743, Val MAD: 0.4918
+Epoch [12/200], Train Loss: 0.1569, Validation Loss: 0.0081, Val MAD: 0.0618
+Epoch [13/200], Train Loss: 0.0443, Validation Loss: 0.0104, Val MAD: 0.0831
+Epoch [14/200], Train Loss: 0.0421, Validation Loss: 0.0091, Val MAD: 0.0811
+Epoch [15/200], Train Loss: 0.0451, Validation Loss: 0.0168, Val MAD: 0.1144
+Epoch [16/200], Train Loss: 0.0272, Validation Loss: 0.0285, Val MAD: 0.1390
+Epoch [17/200], Train Loss: 0.0228, Validation Loss: 0.0124, Val MAD: 0.0804
+Epoch [18/200], Train Loss: 0.0327, Validation Loss: 0.0308, Val MAD: 0.1653
+Epoch [19/200], Train Loss: 0.0254, Validation Loss: 0.0095, Val MAD: 0.0931
+Epoch [20/200], Train Loss: 0.0166, Validation Loss: 0.0046, Val MAD: 0.0508
+🚨 Early stopping at epoch 21 | Best MAD: 0.0388
+Test Loss: 0.0183
+MAD: 0.1091
+RMSE: 0.1289
+MAPE: 18.3412

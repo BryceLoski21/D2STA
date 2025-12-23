@@ -1,0 +1,135 @@
+(D2STA) D:\Code\D2STA\UI-PRMD\ex1>python train.py     
+wandb: Tracking run with wandb version 0.16.6
+wandb: W&B syncing is set to `offline` in this directory.  
+wandb: Run `wandb online` or set WANDB_MODE=online to enable cloud syncing.
+Random seed: 2611
+Epoch [1/100], Train Loss: 0.1544, Validation Loss: 0.0359
+Epoch [2/100], Train Loss: 0.1015, Validation Loss: 0.3539
+Epoch [3/100], Train Loss: 0.0708, Validation Loss: 0.0272
+Epoch [4/100], Train Loss: 0.0724, Validation Loss: 0.2558
+Epoch [5/100], Train Loss: 0.0648, Validation Loss: 0.0206
+Epoch [6/100], Train Loss: 0.0443, Validation Loss: 0.2151
+Epoch [7/100], Train Loss: 0.0566, Validation Loss: 0.0297
+Epoch [8/100], Train Loss: 0.0374, Validation Loss: 0.0502
+Epoch [9/100], Train Loss: 0.0359, Validation Loss: 0.0073
+Epoch [10/100], Train Loss: 0.0322, Validation Loss: 0.0552
+Epoch [11/100], Train Loss: 0.0232, Validation Loss: 0.0177
+Epoch [12/100], Train Loss: 0.0212, Validation Loss: 0.0105
+Epoch [13/100], Train Loss: 0.0113, Validation Loss: 0.0034
+Epoch [14/100], Train Loss: 0.0104, Validation Loss: 0.0114
+Epoch [15/100], Train Loss: 0.0091, Validation Loss: 0.0137
+Epoch [16/100], Train Loss: 0.0039, Validation Loss: 0.0021
+Epoch [17/100], Train Loss: 0.0014, Validation Loss: 0.0011
+Epoch [18/100], Train Loss: 0.0005, Validation Loss: 0.0001
+Epoch [19/100], Train Loss: 0.0003, Validation Loss: 0.0004
+Epoch [20/100], Train Loss: 0.0002, Validation Loss: 0.0001
+Epoch [21/100], Train Loss: 0.0001, Validation Loss: 0.0002
+Epoch [22/100], Train Loss: 0.0000, Validation Loss: 0.0001
+Epoch [23/100], Train Loss: 0.0000, Validation Loss: 0.0002
+Epoch [24/100], Train Loss: 0.0000, Validation Loss: 0.0002
+Epoch [25/100], Train Loss: 0.0000, Validation Loss: 0.0001
+Epoch [26/100], Train Loss: 0.0000, Validation Loss: 0.0002
+Epoch [27/100], Train Loss: 0.0000, Validation Loss: 0.0002
+Epoch [28/100], Train Loss: 0.0000, Validation Loss: 0.0002
+Epoch [29/100], Train Loss: 0.0000, Validation Loss: 0.0002
+Epoch [30/100], Train Loss: 0.0000, Validation Loss: 0.0001
+Epoch [31/100], Train Loss: 0.0000, Validation Loss: 0.0001
+Epoch [32/100], Train Loss: 0.0000, Validation Loss: 0.0002
+Epoch [33/100], Train Loss: 0.0000, Validation Loss: 0.0001
+Epoch [34/100], Train Loss: 0.0000, Validation Loss: 0.0001
+Epoch [35/100], Train Loss: 0.0000, Validation Loss: 0.0001
+Epoch [36/100], Train Loss: 0.0000, Validation Loss: 0.0001
+Epoch [37/100], Train Loss: 0.0000, Validation Loss: 0.0001
+Epoch [38/100], Train Loss: 0.0000, Validation Loss: 0.0002
+Epoch [39/100], Train Loss: 0.0000, Validation Loss: 0.0002
+Epoch [40/100], Train Loss: 0.0000, Validation Loss: 0.0001
+Epoch [41/100], Train Loss: 0.0000, Validation Loss: 0.0001
+Epoch [42/100], Train Loss: 0.0000, Validation Loss: 0.0001
+Epoch [43/100], Train Loss: 0.0000, Validation Loss: 0.0001
+Epoch [44/100], Train Loss: 0.0000, Validation Loss: 0.0001
+Epoch [45/100], Train Loss: 0.0000, Validation Loss: 0.0002
+Epoch [46/100], Train Loss: 0.0000, Validation Loss: 0.0001
+Epoch [47/100], Train Loss: 0.0000, Validation Loss: 0.0001
+Epoch [48/100], Train Loss: 0.0000, Validation Loss: 0.0001
+Epoch [49/100], Train Loss: 0.0000, Validation Loss: 0.0001
+Epoch [50/100], Train Loss: 0.0000, Validation Loss: 0.0001
+Epoch [51/100], Train Loss: 0.0000, Validation Loss: 0.0001
+Epoch [52/100], Train Loss: 0.0000, Validation Loss: 0.0001
+Epoch [53/100], Train Loss: 0.0000, Validation Loss: 0.0001
+Epoch [54/100], Train Loss: 0.0000, Validation Loss: 0.0001
+Epoch [55/100], Train Loss: 0.0000, Validation Loss: 0.0001
+Epoch [56/100], Train Loss: 0.0000, Validation Loss: 0.0002
+Epoch [57/100], Train Loss: 0.0000, Validation Loss: 0.0001
+Epoch [58/100], Train Loss: 0.0000, Validation Loss: 0.0001
+Epoch [59/100], Train Loss: 0.0000, Validation Loss: 0.0001
+Epoch [60/100], Train Loss: 0.0000, Validation Loss: 0.0001
+Epoch [61/100], Train Loss: 0.0000, Validation Loss: 0.0001
+Epoch [62/100], Train Loss: 0.0000, Validation Loss: 0.0001
+Epoch [63/100], Train Loss: 0.0000, Validation Loss: 0.0001
+Epoch [64/100], Train Loss: 0.0000, Validation Loss: 0.0001
+Epoch [65/100], Train Loss: 0.0000, Validation Loss: 0.0001
+Epoch [66/100], Train Loss: 0.0000, Validation Loss: 0.0001
+Epoch [67/100], Train Loss: 0.0000, Validation Loss: 0.0001
+Epoch [68/100], Train Loss: 0.0000, Validation Loss: 0.0001
+Epoch [69/100], Train Loss: 0.0000, Validation Loss: 0.0001
+Epoch [70/100], Train Loss: 0.0000, Validation Loss: 0.0001
+Epoch [71/100], Train Loss: 0.0000, Validation Loss: 0.0001
+Epoch [72/100], Train Loss: 0.0000, Validation Loss: 0.0001
+Epoch [73/100], Train Loss: 0.0000, Validation Loss: 0.0001
+Epoch [74/100], Train Loss: 0.0000, Validation Loss: 0.0001
+Epoch [75/100], Train Loss: 0.0000, Validation Loss: 0.0002
+Epoch [76/100], Train Loss: 0.0000, Validation Loss: 0.0001
+Epoch [77/100], Train Loss: 0.0000, Validation Loss: 0.0001
+Epoch [78/100], Train Loss: 0.0000, Validation Loss: 0.0001
+Epoch [79/100], Train Loss: 0.0000, Validation Loss: 0.0001
+Epoch [80/100], Train Loss: 0.0000, Validation Loss: 0.0001
+Epoch [81/100], Train Loss: 0.0000, Validation Loss: 0.0002
+Epoch [82/100], Train Loss: 0.0000, Validation Loss: 0.0001
+Epoch [83/100], Train Loss: 0.0000, Validation Loss: 0.0002
+Epoch [84/100], Train Loss: 0.0000, Validation Loss: 0.0001
+Epoch [85/100], Train Loss: 0.0000, Validation Loss: 0.0001
+Epoch [86/100], Train Loss: 0.0000, Validation Loss: 0.0001
+Epoch [87/100], Train Loss: 0.0000, Validation Loss: 0.0001
+Epoch [88/100], Train Loss: 0.0000, Validation Loss: 0.0001
+Epoch [89/100], Train Loss: 0.0000, Validation Loss: 0.0001
+Epoch [90/100], Train Loss: 0.0000, Validation Loss: 0.0001
+Epoch [91/100], Train Loss: 0.0000, Validation Loss: 0.0002
+Epoch [92/100], Train Loss: 0.0000, Validation Loss: 0.0001
+Epoch [93/100], Train Loss: 0.0000, Validation Loss: 0.0002
+Epoch [94/100], Train Loss: 0.0000, Validation Loss: 0.0001
+Epoch [95/100], Train Loss: 0.0000, Validation Loss: 0.0001
+Epoch [96/100], Train Loss: 0.0000, Validation Loss: 0.0001
+Epoch [97/100], Train Loss: 0.0000, Validation Loss: 0.0001
+Epoch [98/100], Train Loss: 0.0000, Validation Loss: 0.0002
+Epoch [99/100], Train Loss: 0.0000, Validation Loss: 0.0002
+Epoch [100/100], Train Loss: 0.0000, Validation Loss: 0.0002
+Test Loss: 0.0001
+MAD: 0.0067
+RMSE: 0.0090
+MAPE: 0.7077
+wandb: 
+wandb: Run history:
+wandb:        MAD ▁
+wandb:       MAPE ▁
+wandb:       RMSE ▁
+wandb:      epoch ▁▁▁▁▂▂▂▂▂▃▃▃▃▃▃▄▄▄▄▄▅▅▅▅▅▅▆▆▆▆▆▇▇▇▇▇▇███
+wandb:  grad_norm ██████▅▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:         lr ███████▇▇▇▇▇▆▆▆▆▅▅▅▅▄▄▄▄▃▃▃▃▂▂▂▂▂▁▁▁▁▁▁▁
+wandb:  test_loss ▁
+wandb: train_loss █▄▃▃▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:   val_loss ▂▂█▃▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:
+wandb: Run summary:
+wandb:        MAD 0.00673
+wandb:       MAPE 0.70765
+wandb:       RMSE 0.00905
+wandb:      epoch 100
+wandb:  grad_norm 0.0
+wandb:         lr 0.0
+wandb:  test_loss 8e-05
+wandb: train_loss 0.0
+wandb:   val_loss 0.00016
+wandb:
+wandb: You can sync this run to the cloud by running:
+wandb: wandb sync D:\Code\D2STA\UI-PRMD\ex1\wandb\offline-run-20251223_163026-wax7gb66
+wandb: Find logs at: .\wandb\offline-run-20251223_163026-wax7gb66\logs

@@ -1,0 +1,24 @@
+wandb_version: 1
+
+T_0:
+  value: 13
+T_mult:
+  value: 1
+batch_size:
+  value: 8
+early_stop_delta:
+  value: 0.005194736736043334
+early_stop_patience:
+  value: 19
+epochs:
+  value: 100
+grad_clip:
+  value: 0.9643815480586136
+optimizer:
+  value: sgd
+scheduler_type:
+  value: cosine
+step_gamma:
+  value: 0.8252227576155493
+step_size:
+  value: 4

@@ -1,0 +1,26 @@
+wandb_version: 1
+
+T_0:
+  value: 32.14335600948134
+T_mult:
+  value: 3.522521437791256
+batch_size:
+  value: 32
+epochs:
+  value: 299
+grad_clip:
+  value: 1.0425695382815865
+lr:
+  value: 1.00096268808187
+momentum:
+  value: 0.5058410313796842
+optimizer:
+  value: adam
+scheduler_type:
+  value: step
+step_gamma:
+  value: 0.4418445541299332
+step_size:
+  value: 1.000944490524163
+weight_decay:
+  value: 1.0008257525181532

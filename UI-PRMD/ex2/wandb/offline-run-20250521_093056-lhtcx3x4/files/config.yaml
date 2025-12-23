@@ -1,0 +1,66 @@
+wandb_version: 1
+
+_wandb:
+  desc: null
+  value:
+    python_version: 3.11.8
+    cli_version: 0.16.6
+    framework: torch
+    is_jupyter_run: false
+    is_kaggle_kernel: false
+    start_time: 1747819856
+    t:
+      1:
+      - 1
+      - 5
+      - 53
+      - 55
+      2:
+      - 1
+      - 5
+      - 53
+      - 55
+      3:
+      - 2
+      - 4
+      - 23
+      - 37
+      - 42
+      4: 3.11.8
+      5: 0.16.6
+      8:
+      - 5
+      13: linux-x86_64
+T_0:
+  desc: null
+  value: 11
+T_mult:
+  desc: null
+  value: 2
+batch_size:
+  desc: null
+  value: 8
+early_stop_delta:
+  desc: null
+  value: 0.003901511869670301
+early_stop_patience:
+  desc: null
+  value: 17
+epochs:
+  desc: null
+  value: 100
+grad_clip:
+  desc: null
+  value: 0.2309727658957999
+optimizer:
+  desc: null
+  value: adam
+scheduler_type:
+  desc: null
+  value: cosine
+step_gamma:
+  desc: null
+  value: 0.5699212678173856
+step_size:
+  desc: null
+  value: 3

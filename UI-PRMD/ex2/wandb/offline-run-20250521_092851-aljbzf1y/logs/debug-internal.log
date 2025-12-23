@@ -1,0 +1,159 @@
+2025-05-21 09:28:51,070 INFO    StreamThr :14358 [internal.py:wandb_internal():86] W&B internal server running at pid: 14358, started at: 2025-05-21 09:28:51.069932
+2025-05-21 09:28:51,072 DEBUG   HandlerThread:14358 [handler.py:handle_request():146] handle_request: status
+2025-05-21 09:28:51,076 INFO    WriterThread:14358 [datastore.py:open_for_write():87] open: /home/featurize/work/UI_PRMD/ex2/wandb/offline-run-20250521_092851-aljbzf1y/run-aljbzf1y.wandb
+2025-05-21 09:28:51,125 DEBUG   HandlerThread:14358 [handler.py:handle_request():146] handle_request: run_start
+2025-05-21 09:28:51,137 DEBUG   HandlerThread:14358 [system_info.py:__init__():26] System info init
+2025-05-21 09:28:51,137 DEBUG   HandlerThread:14358 [system_info.py:__init__():41] System info init done
+2025-05-21 09:28:51,137 INFO    HandlerThread:14358 [system_monitor.py:start():194] Starting system monitor
+2025-05-21 09:28:51,137 INFO    SystemMonitor:14358 [system_monitor.py:_start():158] Starting system asset monitoring threads
+2025-05-21 09:28:51,138 INFO    HandlerThread:14358 [system_monitor.py:probe():214] Collecting system info
+2025-05-21 09:28:51,138 INFO    SystemMonitor:14358 [interfaces.py:start():190] Started cpu monitoring
+2025-05-21 09:28:51,139 INFO    SystemMonitor:14358 [interfaces.py:start():190] Started disk monitoring
+2025-05-21 09:28:51,140 INFO    SystemMonitor:14358 [interfaces.py:start():190] Started gpu monitoring
+2025-05-21 09:28:51,142 INFO    SystemMonitor:14358 [interfaces.py:start():190] Started memory monitoring
+2025-05-21 09:28:51,144 INFO    SystemMonitor:14358 [interfaces.py:start():190] Started network monitoring
+2025-05-21 09:28:51,152 DEBUG   HandlerThread:14358 [system_info.py:probe():150] Probing system
+2025-05-21 09:28:51,155 DEBUG   HandlerThread:14358 [gitlib.py:_init_repo():56] git repository is invalid
+2025-05-21 09:28:51,155 DEBUG   HandlerThread:14358 [system_info.py:probe():198] Probing system done
+2025-05-21 09:28:51,155 DEBUG   HandlerThread:14358 [system_monitor.py:probe():223] {'os': 'Linux-5.15.0-105-generic-x86_64-with-glibc2.35', 'python': '3.11.8', 'heartbeatAt': '2025-05-21T09:28:51.152563', 'startedAt': '2025-05-21T09:28:51.057329', 'docker': None, 'cuda': None, 'args': ('--T_0=15', '--T_mult=2', '--batch_size=16', '--early_stop_delta=0.0099629008658052', '--early_stop_patience=11', '--epochs=100', '--grad_clip=0.9968422208688252', '--optimizer=sgd', '--scheduler_type=step', '--step_gamma=0.5925369723067678', '--step_size=5'), 'state': 'running', 'program': '/home/featurize/work/UI_PRMD/ex2/train_sweep.py', 'codePathLocal': 'train_sweep.py', 'codePath': 'train_sweep.py', 'host': 'featurize', 'username': 'featurize', 'executable': '/environment/miniconda3/bin/python', 'cpu_count': 16, 'cpu_count_logical': 16, 'cpu_freq': {'current': 2894.561999999999, 'min': 0.0, 'max': 0.0}, 'cpu_freq_per_core': [{'current': 2894.562, 'min': 0.0, 'max': 0.0}, {'current': 2894.562, 'min': 0.0, 'max': 0.0}, {'current': 2894.562, 'min': 0.0, 'max': 0.0}, {'current': 2894.562, 'min': 0.0, 'max': 0.0}, {'current': 2894.562, 'min': 0.0, 'max': 0.0}, {'current': 2894.562, 'min': 0.0, 'max': 0.0}, {'current': 2894.562, 'min': 0.0, 'max': 0.0}, {'current': 2894.562, 'min': 0.0, 'max': 0.0}, {'current': 2894.562, 'min': 0.0, 'max': 0.0}, {'current': 2894.562, 'min': 0.0, 'max': 0.0}, {'current': 2894.562, 'min': 0.0, 'max': 0.0}, {'current': 2894.562, 'min': 0.0, 'max': 0.0}, {'current': 2894.562, 'min': 0.0, 'max': 0.0}, {'current': 2894.562, 'min': 0.0, 'max': 0.0}, {'current': 2894.562, 'min': 0.0, 'max': 0.0}, {'current': 2894.562, 'min': 0.0, 'max': 0.0}], 'disk': {'/': {'total': 1162.8231506347656, 'used': 22.673564910888672}}, 'gpu': 'NVIDIA GeForce RTX 3090', 'gpu_count': 1, 'gpu_devices': [{'name': 'NVIDIA GeForce RTX 3090', 'memory_total': 25769803776}], 'memory': {'total': 54.91648483276367}}
+2025-05-21 09:28:51,155 INFO    HandlerThread:14358 [system_monitor.py:probe():224] Finished collecting system info
+2025-05-21 09:28:51,155 INFO    HandlerThread:14358 [system_monitor.py:probe():227] Publishing system info
+2025-05-21 09:28:51,155 DEBUG   HandlerThread:14358 [system_info.py:_save_conda():207] Saving list of conda packages installed into the current environment
+2025-05-21 09:28:57,634 DEBUG   HandlerThread:14358 [system_info.py:_save_conda():222] Saving conda packages done
+2025-05-21 09:28:57,636 INFO    HandlerThread:14358 [system_monitor.py:probe():229] Finished publishing system info
+2025-05-21 09:28:57,639 DEBUG   HandlerThread:14358 [handler.py:handle_request():146] handle_request: status_report
+2025-05-21 09:28:57,640 DEBUG   HandlerThread:14358 [handler.py:handle_request():146] handle_request: keepalive
+2025-05-21 09:28:57,640 DEBUG   SenderThread:14358 [sender.py:send_request():406] send_request: status_report
+2025-05-21 09:28:57,794 DEBUG   HandlerThread:14358 [handler.py:handle_request():146] handle_request: python_packages
+2025-05-21 09:28:58,327 DEBUG   HandlerThread:14358 [handler.py:handle_request():146] handle_request: partial_history
+2025-05-21 09:28:58,521 DEBUG   HandlerThread:14358 [handler.py:handle_request():146] handle_request: partial_history
+2025-05-21 09:28:58,717 DEBUG   HandlerThread:14358 [handler.py:handle_request():146] handle_request: partial_history
+2025-05-21 09:28:58,911 DEBUG   HandlerThread:14358 [handler.py:handle_request():146] handle_request: partial_history
+2025-05-21 09:28:59,108 DEBUG   HandlerThread:14358 [handler.py:handle_request():146] handle_request: partial_history
+2025-05-21 09:28:59,303 DEBUG   HandlerThread:14358 [handler.py:handle_request():146] handle_request: partial_history
+2025-05-21 09:28:59,497 DEBUG   HandlerThread:14358 [handler.py:handle_request():146] handle_request: partial_history
+2025-05-21 09:28:59,691 DEBUG   HandlerThread:14358 [handler.py:handle_request():146] handle_request: partial_history
+2025-05-21 09:28:59,885 DEBUG   HandlerThread:14358 [handler.py:handle_request():146] handle_request: partial_history
+2025-05-21 09:29:00,079 DEBUG   HandlerThread:14358 [handler.py:handle_request():146] handle_request: partial_history
+2025-05-21 09:29:00,274 DEBUG   HandlerThread:14358 [handler.py:handle_request():146] handle_request: partial_history
+2025-05-21 09:29:00,469 DEBUG   HandlerThread:14358 [handler.py:handle_request():146] handle_request: partial_history
+2025-05-21 09:29:00,666 DEBUG   HandlerThread:14358 [handler.py:handle_request():146] handle_request: partial_history
+2025-05-21 09:29:00,861 DEBUG   HandlerThread:14358 [handler.py:handle_request():146] handle_request: partial_history
+2025-05-21 09:29:01,056 DEBUG   HandlerThread:14358 [handler.py:handle_request():146] handle_request: partial_history
+2025-05-21 09:29:01,252 DEBUG   HandlerThread:14358 [handler.py:handle_request():146] handle_request: partial_history
+2025-05-21 09:29:01,464 DEBUG   HandlerThread:14358 [handler.py:handle_request():146] handle_request: partial_history
+2025-05-21 09:29:01,641 DEBUG   HandlerThread:14358 [handler.py:handle_request():146] handle_request: status_report
+2025-05-21 09:29:01,641 DEBUG   SenderThread:14358 [sender.py:send_request():406] send_request: status_report
+2025-05-21 09:29:01,709 DEBUG   HandlerThread:14358 [handler.py:handle_request():146] handle_request: partial_history
+2025-05-21 09:29:01,945 DEBUG   HandlerThread:14358 [handler.py:handle_request():146] handle_request: partial_history
+2025-05-21 09:29:02,173 DEBUG   HandlerThread:14358 [handler.py:handle_request():146] handle_request: partial_history
+2025-05-21 09:29:02,399 DEBUG   HandlerThread:14358 [handler.py:handle_request():146] handle_request: partial_history
+2025-05-21 09:29:02,628 DEBUG   HandlerThread:14358 [handler.py:handle_request():146] handle_request: partial_history
+2025-05-21 09:29:02,869 DEBUG   HandlerThread:14358 [handler.py:handle_request():146] handle_request: partial_history
+2025-05-21 09:29:03,121 DEBUG   HandlerThread:14358 [handler.py:handle_request():146] handle_request: partial_history
+2025-05-21 09:29:03,353 DEBUG   HandlerThread:14358 [handler.py:handle_request():146] handle_request: partial_history
+2025-05-21 09:29:03,583 DEBUG   HandlerThread:14358 [handler.py:handle_request():146] handle_request: partial_history
+2025-05-21 09:29:03,815 DEBUG   HandlerThread:14358 [handler.py:handle_request():146] handle_request: partial_history
+2025-05-21 09:29:04,061 DEBUG   HandlerThread:14358 [handler.py:handle_request():146] handle_request: partial_history
+2025-05-21 09:29:04,063 DEBUG   SenderThread:14358 [sender.py:send():379] send: exit
+2025-05-21 09:29:04,063 INFO    SenderThread:14358 [sender.py:send_exit():586] handling exit code: 0
+2025-05-21 09:29:04,063 INFO    SenderThread:14358 [sender.py:send_exit():588] handling runtime: 12
+2025-05-21 09:29:04,064 INFO    SenderThread:14358 [sender.py:_save_file():1390] saving file wandb-summary.json with policy end
+2025-05-21 09:29:04,064 INFO    SenderThread:14358 [sender.py:send_exit():594] send defer
+2025-05-21 09:29:04,064 DEBUG   HandlerThread:14358 [handler.py:handle_request():146] handle_request: defer
+2025-05-21 09:29:04,064 INFO    HandlerThread:14358 [handler.py:handle_request_defer():172] handle defer: 0
+2025-05-21 09:29:04,065 DEBUG   SenderThread:14358 [sender.py:send_request():406] send_request: defer
+2025-05-21 09:29:04,065 INFO    SenderThread:14358 [sender.py:send_request_defer():610] handle sender defer: 0
+2025-05-21 09:29:04,065 INFO    SenderThread:14358 [sender.py:transition_state():614] send defer: 1
+2025-05-21 09:29:04,065 DEBUG   HandlerThread:14358 [handler.py:handle_request():146] handle_request: defer
+2025-05-21 09:29:04,065 INFO    HandlerThread:14358 [handler.py:handle_request_defer():172] handle defer: 1
+2025-05-21 09:29:04,065 DEBUG   SenderThread:14358 [sender.py:send_request():406] send_request: defer
+2025-05-21 09:29:04,065 INFO    SenderThread:14358 [sender.py:send_request_defer():610] handle sender defer: 1
+2025-05-21 09:29:04,065 INFO    SenderThread:14358 [sender.py:transition_state():614] send defer: 2
+2025-05-21 09:29:04,065 DEBUG   HandlerThread:14358 [handler.py:handle_request():146] handle_request: defer
+2025-05-21 09:29:04,065 INFO    HandlerThread:14358 [handler.py:handle_request_defer():172] handle defer: 2
+2025-05-21 09:29:04,065 INFO    HandlerThread:14358 [system_monitor.py:finish():203] Stopping system monitor
+2025-05-21 09:29:04,066 INFO    HandlerThread:14358 [interfaces.py:finish():202] Joined cpu monitor
+2025-05-21 09:29:04,066 DEBUG   SystemMonitor:14358 [system_monitor.py:_start():172] Starting system metrics aggregation loop
+2025-05-21 09:29:04,066 DEBUG   SystemMonitor:14358 [system_monitor.py:_start():179] Finished system metrics aggregation loop
+2025-05-21 09:29:04,066 DEBUG   SystemMonitor:14358 [system_monitor.py:_start():183] Publishing last batch of metrics
+2025-05-21 09:29:04,068 INFO    HandlerThread:14358 [interfaces.py:finish():202] Joined disk monitor
+2025-05-21 09:29:04,120 INFO    HandlerThread:14358 [interfaces.py:finish():202] Joined gpu monitor
+2025-05-21 09:29:04,120 INFO    HandlerThread:14358 [interfaces.py:finish():202] Joined memory monitor
+2025-05-21 09:29:04,121 INFO    HandlerThread:14358 [interfaces.py:finish():202] Joined network monitor
+2025-05-21 09:29:04,121 DEBUG   SenderThread:14358 [sender.py:send_request():406] send_request: defer
+2025-05-21 09:29:04,121 INFO    SenderThread:14358 [sender.py:send_request_defer():610] handle sender defer: 2
+2025-05-21 09:29:04,121 INFO    SenderThread:14358 [sender.py:transition_state():614] send defer: 3
+2025-05-21 09:29:04,121 DEBUG   HandlerThread:14358 [handler.py:handle_request():146] handle_request: defer
+2025-05-21 09:29:04,121 INFO    HandlerThread:14358 [handler.py:handle_request_defer():172] handle defer: 3
+2025-05-21 09:29:04,121 DEBUG   SenderThread:14358 [sender.py:send_request():406] send_request: defer
+2025-05-21 09:29:04,121 INFO    SenderThread:14358 [sender.py:send_request_defer():610] handle sender defer: 3
+2025-05-21 09:29:04,121 INFO    SenderThread:14358 [sender.py:transition_state():614] send defer: 4
+2025-05-21 09:29:04,121 DEBUG   HandlerThread:14358 [handler.py:handle_request():146] handle_request: defer
+2025-05-21 09:29:04,122 INFO    HandlerThread:14358 [handler.py:handle_request_defer():172] handle defer: 4
+2025-05-21 09:29:04,122 DEBUG   SenderThread:14358 [sender.py:send_request():406] send_request: defer
+2025-05-21 09:29:04,122 INFO    SenderThread:14358 [sender.py:send_request_defer():610] handle sender defer: 4
+2025-05-21 09:29:04,122 INFO    SenderThread:14358 [sender.py:transition_state():614] send defer: 5
+2025-05-21 09:29:04,122 DEBUG   HandlerThread:14358 [handler.py:handle_request():146] handle_request: defer
+2025-05-21 09:29:04,122 INFO    HandlerThread:14358 [handler.py:handle_request_defer():172] handle defer: 5
+2025-05-21 09:29:04,122 DEBUG   SenderThread:14358 [sender.py:send_request():406] send_request: defer
+2025-05-21 09:29:04,122 INFO    SenderThread:14358 [sender.py:send_request_defer():610] handle sender defer: 5
+2025-05-21 09:29:04,122 INFO    SenderThread:14358 [sender.py:transition_state():614] send defer: 6
+2025-05-21 09:29:04,122 DEBUG   HandlerThread:14358 [handler.py:handle_request():146] handle_request: defer
+2025-05-21 09:29:04,123 INFO    HandlerThread:14358 [handler.py:handle_request_defer():172] handle defer: 6
+2025-05-21 09:29:04,123 DEBUG   SenderThread:14358 [sender.py:send_request():406] send_request: defer
+2025-05-21 09:29:04,123 INFO    SenderThread:14358 [sender.py:send_request_defer():610] handle sender defer: 6
+2025-05-21 09:29:04,123 INFO    SenderThread:14358 [sender.py:transition_state():614] send defer: 7
+2025-05-21 09:29:04,123 DEBUG   HandlerThread:14358 [handler.py:handle_request():146] handle_request: status_report
+2025-05-21 09:29:04,123 DEBUG   HandlerThread:14358 [handler.py:handle_request():146] handle_request: defer
+2025-05-21 09:29:04,123 INFO    HandlerThread:14358 [handler.py:handle_request_defer():172] handle defer: 7
+2025-05-21 09:29:04,123 DEBUG   SenderThread:14358 [sender.py:send_request():406] send_request: status_report
+2025-05-21 09:29:04,123 DEBUG   SenderThread:14358 [sender.py:send_request():406] send_request: defer
+2025-05-21 09:29:04,123 INFO    SenderThread:14358 [sender.py:send_request_defer():610] handle sender defer: 7
+2025-05-21 09:29:04,123 INFO    SenderThread:14358 [sender.py:transition_state():614] send defer: 8
+2025-05-21 09:29:04,123 DEBUG   HandlerThread:14358 [handler.py:handle_request():146] handle_request: defer
+2025-05-21 09:29:04,123 INFO    HandlerThread:14358 [handler.py:handle_request_defer():172] handle defer: 8
+2025-05-21 09:29:04,124 DEBUG   SenderThread:14358 [sender.py:send_request():406] send_request: defer
+2025-05-21 09:29:04,124 INFO    SenderThread:14358 [sender.py:send_request_defer():610] handle sender defer: 8
+2025-05-21 09:29:04,124 INFO    SenderThread:14358 [sender.py:transition_state():614] send defer: 9
+2025-05-21 09:29:04,124 DEBUG   HandlerThread:14358 [handler.py:handle_request():146] handle_request: defer
+2025-05-21 09:29:04,124 INFO    HandlerThread:14358 [handler.py:handle_request_defer():172] handle defer: 9
+2025-05-21 09:29:04,124 DEBUG   SenderThread:14358 [sender.py:send_request():406] send_request: defer
+2025-05-21 09:29:04,124 INFO    SenderThread:14358 [sender.py:send_request_defer():610] handle sender defer: 9
+2025-05-21 09:29:04,124 INFO    SenderThread:14358 [sender.py:transition_state():614] send defer: 10
+2025-05-21 09:29:04,124 DEBUG   HandlerThread:14358 [handler.py:handle_request():146] handle_request: defer
+2025-05-21 09:29:04,124 INFO    HandlerThread:14358 [handler.py:handle_request_defer():172] handle defer: 10
+2025-05-21 09:29:04,124 DEBUG   SenderThread:14358 [sender.py:send_request():406] send_request: defer
+2025-05-21 09:29:04,124 INFO    SenderThread:14358 [sender.py:send_request_defer():610] handle sender defer: 10
+2025-05-21 09:29:04,124 INFO    SenderThread:14358 [sender.py:transition_state():614] send defer: 11
+2025-05-21 09:29:04,124 DEBUG   HandlerThread:14358 [handler.py:handle_request():146] handle_request: defer
+2025-05-21 09:29:04,124 INFO    HandlerThread:14358 [handler.py:handle_request_defer():172] handle defer: 11
+2025-05-21 09:29:04,125 DEBUG   SenderThread:14358 [sender.py:send_request():406] send_request: defer
+2025-05-21 09:29:04,125 INFO    SenderThread:14358 [sender.py:send_request_defer():610] handle sender defer: 11
+2025-05-21 09:29:04,125 INFO    SenderThread:14358 [sender.py:transition_state():614] send defer: 12
+2025-05-21 09:29:04,125 DEBUG   HandlerThread:14358 [handler.py:handle_request():146] handle_request: defer
+2025-05-21 09:29:04,125 INFO    HandlerThread:14358 [handler.py:handle_request_defer():172] handle defer: 12
+2025-05-21 09:29:04,125 DEBUG   SenderThread:14358 [sender.py:send_request():406] send_request: defer
+2025-05-21 09:29:04,125 INFO    SenderThread:14358 [sender.py:send_request_defer():610] handle sender defer: 12
+2025-05-21 09:29:04,125 INFO    SenderThread:14358 [sender.py:transition_state():614] send defer: 13
+2025-05-21 09:29:04,125 DEBUG   HandlerThread:14358 [handler.py:handle_request():146] handle_request: defer
+2025-05-21 09:29:04,125 INFO    HandlerThread:14358 [handler.py:handle_request_defer():172] handle defer: 13
+2025-05-21 09:29:04,125 DEBUG   SenderThread:14358 [sender.py:send_request():406] send_request: defer
+2025-05-21 09:29:04,125 INFO    SenderThread:14358 [sender.py:send_request_defer():610] handle sender defer: 13
+2025-05-21 09:29:04,125 INFO    SenderThread:14358 [sender.py:transition_state():614] send defer: 14
+2025-05-21 09:29:04,125 DEBUG   HandlerThread:14358 [handler.py:handle_request():146] handle_request: defer
+2025-05-21 09:29:04,125 INFO    HandlerThread:14358 [handler.py:handle_request_defer():172] handle defer: 14
+2025-05-21 09:29:04,126 DEBUG   SenderThread:14358 [sender.py:send():379] send: final
+2025-05-21 09:29:04,126 DEBUG   SenderThread:14358 [sender.py:send_request():406] send_request: defer
+2025-05-21 09:29:04,126 INFO    SenderThread:14358 [sender.py:send_request_defer():610] handle sender defer: 14
+2025-05-21 09:29:04,127 DEBUG   HandlerThread:14358 [handler.py:handle_request():146] handle_request: poll_exit
+2025-05-21 09:29:04,127 DEBUG   SenderThread:14358 [sender.py:send_request():406] send_request: poll_exit
+2025-05-21 09:29:04,127 DEBUG   HandlerThread:14358 [handler.py:handle_request():146] handle_request: internal_messages
+2025-05-21 09:29:04,128 DEBUG   HandlerThread:14358 [handler.py:handle_request():146] handle_request: server_info
+2025-05-21 09:29:04,128 DEBUG   SenderThread:14358 [sender.py:send_request():406] send_request: server_info
+2025-05-21 09:29:04,129 DEBUG   HandlerThread:14358 [handler.py:handle_request():146] handle_request: get_summary
+2025-05-21 09:29:04,129 DEBUG   HandlerThread:14358 [handler.py:handle_request():146] handle_request: sampled_history
+2025-05-21 09:29:04,173 DEBUG   HandlerThread:14358 [handler.py:handle_request():146] handle_request: shutdown
+2025-05-21 09:29:04,174 INFO    HandlerThread:14358 [handler.py:finish():866] shutting down handler
+2025-05-21 09:29:05,128 INFO    WriterThread:14358 [datastore.py:close():296] close: /home/featurize/work/UI_PRMD/ex2/wandb/offline-run-20250521_092851-aljbzf1y/run-aljbzf1y.wandb
+2025-05-21 09:29:05,128 INFO    SenderThread:14358 [sender.py:finish():1546] shutting down sender

@@ -1,0 +1,41 @@
+Current configuration:
+  T_0: 11
+  T_mult: 2
+  batch_size: 8
+  early_stop_delta: 0.005187371441653569
+  early_stop_patience: 11
+  epochs: 100
+  grad_clip: 0.7814644553668475
+  optimizer: sgd
+  scheduler_type: step
+  step_gamma: 0.5529016876167461
+  step_size: 3
+Random seed: 1391
+Using EarlyStopper with patience=11, min_delta=0.005187371441653569
+Training for 100 epochs
+Epoch [1/100], Train Loss: 0.2588, Validation Loss: 2.1207, Val MAD: 1.4820
+Epoch [2/100], Train Loss: 0.0576, Validation Loss: 0.3393, Val MAD: 0.5024
+Epoch [3/100], Train Loss: 0.0519, Validation Loss: 0.1010, Val MAD: 0.2925
+Epoch [4/100], Train Loss: 0.0450, Validation Loss: 0.0821, Val MAD: 0.1984
+Epoch [5/100], Train Loss: 0.0251, Validation Loss: 0.0410, Val MAD: 0.1470
+Epoch [6/100], Train Loss: 0.0336, Validation Loss: 0.0211, Val MAD: 0.1164
+Epoch [7/100], Train Loss: 0.0198, Validation Loss: 0.0162, Val MAD: 0.1113
+Epoch [8/100], Train Loss: 0.0212, Validation Loss: 0.0165, Val MAD: 0.1062
+Epoch [9/100], Train Loss: 0.0244, Validation Loss: 0.0158, Val MAD: 0.0970
+Epoch [10/100], Train Loss: 0.0223, Validation Loss: 0.0133, Val MAD: 0.1033
+Epoch [11/100], Train Loss: 0.0186, Validation Loss: 0.0106, Val MAD: 0.0819
+Epoch [12/100], Train Loss: 0.0191, Validation Loss: 0.0187, Val MAD: 0.0907
+Epoch [13/100], Train Loss: 0.0179, Validation Loss: 0.0138, Val MAD: 0.0967
+Epoch [14/100], Train Loss: 0.0261, Validation Loss: 0.0212, Val MAD: 0.1156
+Epoch [15/100], Train Loss: 0.0156, Validation Loss: 0.0159, Val MAD: 0.0932
+Epoch [16/100], Train Loss: 0.0191, Validation Loss: 0.0074, Val MAD: 0.0823
+Epoch [17/100], Train Loss: 0.0172, Validation Loss: 0.0163, Val MAD: 0.1164
+Epoch [18/100], Train Loss: 0.0177, Validation Loss: 0.0209, Val MAD: 0.1243
+Epoch [19/100], Train Loss: 0.0134, Validation Loss: 0.0172, Val MAD: 0.0870
+Epoch [20/100], Train Loss: 0.0164, Validation Loss: 0.0172, Val MAD: 0.0854
+Epoch [21/100], Train Loss: 0.0107, Validation Loss: 0.0177, Val MAD: 0.1068
+🚨 Early stopping at epoch 22 | Best MAD: 0.0819
+Test Loss: 0.0061
+MAD: 0.0768
+RMSE: 0.0851
+MAPE: 8.2198
