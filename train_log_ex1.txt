@@ -131,5 +131,3 @@ wandb: train_loss 0.0
 wandb:   val_loss 0.00016
 wandb:
 wandb: You can sync this run to the cloud by running:
-wandb: wandb sync D:\Code\D2STA\UI-PRMD\ex1\wandb\offline-run-20251223_163026-wax7gb66
-wandb: Find logs at: .\wandb\offline-run-20251223_163026-wax7gb66\logs
